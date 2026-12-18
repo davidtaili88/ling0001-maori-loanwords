@@ -1,0 +1,497 @@
+lemma,macron_spelling,variants,category,gloss,english_equiv,flag,proper_noun,source,target
+maori,Māori,,ethnonym,Māori people / language,,ethnonym (report with and without),N,WP;GL,Y
+pakeha,Pākehā,,ethnonym,New Zealander of European descent,European,ethnonym (report with and without),N,WP;GL,Y
+kiwi,kiwi,,ethnonym,New Zealander / the bird,New Zealander,ethnonym; senses set per hit: kiwi (New Zealander) default / kiwi (bird),N,WP;GL,Y
+maoridom,Māoridom,,ethnonym,the Māori world (English-derived hybrid),,ethnonym; hybrid formation,N,AD,Y
+kia ora,kia ora,kiaora,greeting,hello / thank you,hello,,N,WP;GL;TG,Y
+ka pai,ka pai,kapai,greeting,good / well done,good,,N,WP;GL,Y
+haere mai,haere mai,,greeting,welcome,welcome,,N,WP;GL,Y
+haere ra,haere rā,,greeting,goodbye,goodbye,,N,WP,Y
+tena koe,tēnā koe,,greeting,hello (to one person),,,N,AD,Y
+tena koutou,tēnā koutou,,greeting,hello (to several),,,N,AD,Y
+tena korua,tēnā kōrua,,greeting,hello (to two),,,N,AD,Y
+kei te pai,kei te pai,,greeting,all right / that's good,,,N,GL,Y
+kia kaha,kia kaha,,greeting,be strong,,,N,WP,Y
+aue,auē,,greeting,alas! / oh no,,,N,GL;TG,Y
+arohanui,arohanui,,greeting,lots of love (sign-off),,,N,WP,Y
+morena,mōrena,,greeting,good morning,good morning,,N,AD,Y
+hei konei,hei konei,hei kona,greeting,goodbye,goodbye,,N,GL,Y
+ae,āe,,greeting,yes,yes,counted only where WSC-tagged (untagged ae = English eh); loanword unless inside a Maori stretch,N,GL;TG,TAG
+ne,nē,,greeting,eh? (tag particle),,English/French homograph — counted only where WSC-tagged,N,GL;TG,TAG
+whanau,whānau,,people,extended family,family,,N,WP;GL;TG,Y
+iwi,iwi,,people,tribe / people,tribe,,N,WP;GL;TG,Y
+hapu,hapū,,people,subtribe / pregnant,subtribe,,N,WP;GL;TG,Y
+kaumatua,kaumātua,,people,elder,elder,,N,WP;GL;TG,Y
+kuia,kuia,,people,elderly woman,,,N,GL;TG,Y
+koroua,koroua,,people,elderly man,,,N,GL;TG,Y
+koro,koro,,people,grandfather / elderly man,grandfather,,N,TG,Y
+rangatira,rangatira,,people,chief,chief,,N,WP;GL;TG,Y
+tohunga,tohunga,,people,priest / expert,,,N,WP,Y
+ariki,ariki,,people,paramount chief,,,N,AD,Y
+tangata whenua,tangata whenua,,people,people of the land / indigenous people,,,N,WP;GL,Y
+tangata,tangata,,people,person / people,,often inside Māori phrases,N,GL,Y
+tamariki,tamariki,,people,children,children,,N,WP;GL;TG,Y
+mokopuna,mokopuna,,people,grandchild / descendants,grandchild,,N,WP;GL;TG,Y
+moko,moko,,people,grandchild (short) / facial tattoo,,two senses: set per hit (moko (grandchild) / moko (tattoo)),N,WP;GL;TG,Y
+tipuna,tīpuna,tupuna,people,ancestors,ancestors,,N,GL;TG,Y
+wahine,wahine,,people,woman / women,woman,,N,GL;TG,Y
+tane,tāne,,people,man / husband,man,also the god Tāne / personal names,N,TG,Y
+runanga,rūnanga,,people,council / tribal assembly,council,,N,GL;TG,Y
+kaitiaki,kaitiaki,,people,guardian,guardian,,N,WP;TG,Y
+atua,atua,,people,god / spirit,god,,N,TG,Y
+ropu,rōpū,,people,group,group,,N,GL,Y
+marae,marae,,culture,meeting complex,,,N,WP;GL;TG,Y
+marae atea,marae ātea,,culture,open space in front of meeting house,,,N,GL,Y
+wharenui,wharenui,,culture,meeting house,meeting house,,N,GL;TG,Y
+wharekura,wharekura,,culture,school / Māori-medium secondary school,,,N,TG,Y
+whare,whare,,culture,house / building,house,also a place name,N,WP;GL;TG,Y
+hui,hui,hui've,culture,meeting / gathering,meeting,,N,WP;GL;TG,Y
+tangi,tangi,tangihanga,culture,funeral / mourning,funeral,,N,WP;GL;TG,Y
+haka,haka,,culture,posture dance / challenge,war dance,,N,WP;GL;TG,Y
+kapa haka,kapa haka,,culture,performing-arts group / festival,,,N,WP,Y
+poi,poi,,culture,ball on a cord used in dance,,,N,WP;GL;TG,Y
+karakia,karakia,karakii,culture,prayer / incantation,prayer,,N,WP;GL;TG,Y
+waiata,waiata,,culture,song,song,,N,WP;GL;TG,Y
+moteatea,mōteatea,,culture,traditional chant,,,N,TG,Y
+powhiri,pōwhiri,pohiri,culture,welcome ceremony,welcome ceremony,,N,WP;TG,Y
+whaikorero,whaikōrero,whai korero,culture,formal speech / oratory,speech,,N,WP;TG,Y
+karanga,karanga,,culture,ceremonial call of welcome,,,N,GL,Y
+korero,kōrero,,culture,talk / discussion / story,talk,,N,WP;GL;TG,Y
+kaupapa,kaupapa,,culture,topic / policy / principle,,,N,WP;GL;TG,Y
+tikanga,tikanga,,culture,custom / correct procedure,custom,,N,GL;TG,Y
+whakapapa,whakapapa,,culture,genealogy,genealogy,,N,WP;GL;TG,Y
+mana,mana,,culture,prestige / authority,prestige,also general English 'mana'; names,N,WP;GL;TG,Y
+tapu,tapu,,culture,sacred / restricted,sacred,,N,WP;GL;TG,Y
+wahi tapu,wāhi tapu,,culture,sacred site,sacred site,,N,WP,Y
+utu,utu,,culture,revenge / reciprocity / payment,revenge,,N,WP,Y
+aroha,aroha,,culture,love / compassion,love,also personal name; place Te Aroha,N,WP;GL;TG,Y
+wairua,wairua,,culture,spirit / soul,spirit,also a place name,N,WP;GL;TG,Y
+mauri,mauri,,culture,life force,life force,,N,WP,Y
+taonga,taonga,,culture,treasure,treasure,,N,WP;GL;TG,Y
+koha,koha,,culture,gift / donation,donation,,N,WP,Y
+mahi,mahi,,culture,work,work,,N,WP;GL;TG,Y
+kohanga reo,kōhanga reo,,culture,Māori-language preschool,,,N,WP;GL;TG,Y
+kohanga,kōhanga,,culture,nest (short for kōhanga reo),,,N,GL;TG,Y
+kura kaupapa,kura kaupapa,kura kaupapa maori,culture,Māori-immersion school,,,N,WP;GL;TG,Y
+kura,kura,,culture,school,school,also personal names,N,GL;TG,Y
+wananga,wānanga,,culture,place of learning / seminar,,,N,GL;TG,Y
+te reo,te reo,te reo maori,culture,the (Māori) language,Māori language,,N,WP;GL;TG,Y
+reo,reo,,culture,language / voice,language,,N,GL;TG,Y
+urupa,urupā,,culture,cemetery,cemetery,,N,WP;GL;TG,Y
+waka,waka,,culture,canoe / vehicle,canoe,,N,WP;GL;TG,Y
+pa,pā,,culture,fortified village / settlement,fort,English 'pa' (father); PA = Press Association,N,WP;GL;TG,Y
+maoritanga,Māoritanga,,culture,Māori culture / Māoriness,Māori culture,,N,WP;GL,Y
+taha maori,taha Māori,,culture,Māori side / dimension,,,N,TG,Y
+rangatiratanga,rangatiratanga,,culture,chieftainship / authority,sovereignty,,N,GL,Y
+tino rangatiratanga,tino rangatiratanga,tino rangatira,culture,self-determination / sovereignty,sovereignty,,N,WP;GL;TG,Y
+kawanatanga,kāwanatanga,,culture,governance (Treaty term),governance,,N,WP,Y
+kotahitanga,kotahitanga,,culture,unity,unity,also movement/party names,N,TG,Y
+tautoko,tautoko,,culture,support,support,,N,GL;TG,Y
+hikoi,hīkoi,,culture,walk / protest march,march,,N,WP,Y
+hongi,hongi,,culture,pressing of noses in greeting,,,N,WP,Y
+hangi,hāngī,,culture,earth oven / its food,earth oven,,N,WP;GL;TG,Y
+hakari,hākari,,culture,feast,feast,,N,GL;TG,Y
+taniwha,taniwha,,culture,legendary water creature,,,N,WP;GL,Y
+tiki,tiki,hei tiki,culture,carved human figure / pendant,,'tiki tour' is NZE slang,N,WP,Y
+koru,koru,,culture,fern-frond motif,,,N,WP,Y
+tukutuku,tukutuku,,culture,woven wall panels,,,N,WP,Y
+manaia,manaia,,culture,guardian figure in carving,,,N,WP,Y
+pounamu,pounamu,,culture,greenstone,greenstone,,N,WP,Y
+mere,mere,,culture,short flat club,,English/French homograph — counted only where WSC-tagged,N,AD,TAG
+patu,patu,,culture,club / to strike,club,,N,AD,Y
+taiaha,taiaha,,culture,long fighting staff,,,N,AD,Y
+korowai,korowai,,culture,feather cloak,cloak,,N,AD,Y
+kete,kete,,culture,woven basket,basket,,N,AD,Y
+rahui,rāhui,,culture,temporary ban / restriction,ban,,N,WP,Y
+rohe,rohe,,culture,tribal area / district,district,,N,WP;GL,Y
+takiwa,takiwā,,culture,district / area,district,,N,TG,Y
+papakainga,papakāinga,,culture,communal housing land,,,N,WP,Y
+turangawaewae,tūrangawaewae,,culture,a place to stand / home ground,,,N,WP;TG,Y
+mihi,mihi,mihimihi;mihied,culture,greeting speech / acknowledgement,greeting,English morphology attested ('mihied'),N,WP;TG,Y
+manaakitanga,manaakitanga,manakitanga,culture,hospitality / care,hospitality,,N,TG,Y
+mahinga mataitai,mahinga mātaitai,,culture,traditional seafood-gathering place,,,N,WP,Y
+taurima,taurima,,culture,hosting visitors,,,N,GL;TG,Y
+putea,pūtea,,culture,fund / funding,fund,,N,TG,Y
+whakaiti,whakaiti,,culture,humble / belittle,humble,rare; loanword unless inside a Maori stretch,N,TG,Y
+atawhai,atawhai,,culture,kindness / care,kindness,,N,TG,Y
+taihoa,taihoa,,other,wait / not yet,wait,,N,WP;TG,Y
+hoha,hōhā,,other,fed up / annoyed / boring,bored,,N,GL;TG,Y
+puku,puku,,other,belly / stomach,belly,,N,WP,Y
+pakaru,pakarū,puckeroo;puckerooed,other,broken,broken,,N,WP,Y
+tutu,tūtū,,other,to fiddle / fidget; also a shrub,fiddle,English 'tutu' (ballet),N,WP;TG,Y
+mimi,mimi,,other,urinate (child talk),wee,,N,TG,Y
+moumou,moumou,,other,waste / wasteful,waste,,N,GL,Y
+haurangi,haurangi,,other,drunk,drunk,,N,TG,Y
+atahua,ātaahua,ataahua,other,beautiful,beautiful,rare; loanword unless inside a Maori stretch,N,TG,Y
+hohonu,hōhonu,,other,deep,deep,rare; loanword unless inside a Maori stretch,N,TG,Y
+taringa,taringa,,other,ear,ear,rare; loanword unless inside a Maori stretch,N,TG,Y
+motoka,motokā,,other,car (transliteration),car,,N,TG,Y
+hoe,hoe,,other,paddle / to paddle,paddle,English 'hoe' (garden tool) — check every hit,N,GL;TG,Y
+toa,toa,,other,warrior / brave,warrior,personal names / brands,N,GL,Y
+kaha,kaha,,other,strong / strength,strength,,N,GL,Y
+tahuhu,tāhuhu,,culture,ridgepole of meeting house,,,N,TG,Y
+purapura,purapura,,other,seed,seed,rare; loanword unless inside a Maori stretch,N,TG,Y
+kohikohinga,kohikohinga,kohikohing,other,collection,collection,rare; loanword unless inside a Maori stretch,N,TG,Y
+whakamaoritia,whakamāoritia,,other,translate into Māori,,rare; loanword unless inside a Maori stretch,N,TG,Y
+maunga,maunga,,nature,mountain,mountain,,N,TG,Y
+moana,moana,,nature,sea / ocean,sea,also personal names; also a place name,N,GL,Y
+whenua,whenua,,nature,land / placenta,land,,N,GL,Y
+rakau,rākau,,nature,tree / stick / weapon,tree,,N,TG,Y
+motu,motu,,nature,island,island,,N,TG,Y
+wai,wai,,nature,water,water,common in placenames,N,WP,Y
+matangi,matangi,,nature,breeze / wind,breeze,,N,WP,Y
+kai,kai,,food,food,food,also personal names,N,WP;GL;TG,Y
+kaimoana,kaimoana,kai moana;kaimo,food,seafood,seafood,,N,WP;GL;TG,Y
+kumara,kūmara,kumera,food,sweet potato,sweet potato,,N,WP;GL,Y
+puha,pūhā,,food,sow thistle (edible green),sow thistle,,N,AD,Y
+paua,pāua,,food,abalone,abalone,,N,WP;GL,Y
+pipi,pipi,,food,type of shellfish,,,N,GL;TG,Y
+kina,kina,,food,sea urchin,sea urchin,,N,WP,Y
+toheroa,toheroa,,food,type of shellfish,,,N,WP,Y
+tuatua,tuatua,,food,type of shellfish,,,N,AD,Y
+kutai,kūtai,,food,mussel,mussel,,N,TG,Y
+kahawai,kahawai,,food,type of fish,,,N,AD,Y
+tarakihi,tarakihi,terakihi,food,type of fish,,,N,WP,Y
+hapuku,hāpuku,hapuka,food,groper (fish),groper,,N,AD,Y
+rewena,rēwena,,food,potato-yeast bread,,,N,AD,Y
+titi,tītī,,food,muttonbird,muttonbird,,N,AD,Y
+kiwifruit,kiwifruit,,food,kiwifruit,Chinese gooseberry,hybrid compound,N,AD,Y
+huhu,huhu,,nature,large beetle (grub),,,N,WP,Y
+huia,huia,,nature,extinct bird,,,N,WP,Y
+kaka,kākā,,nature,native parrot,,,N,WP,Y
+kakapo,kākāpō,,nature,flightless parrot,,,N,WP,Y
+kakariki,kākāriki,,nature,parakeet,parakeet,,N,AD,Y
+kahikatea,kahikatea,,nature,white pine,white pine,,N,WP;TG,Y
+katipo,katipō,,nature,venomous spider,,,N,WP,Y
+kauri,kauri,,nature,large conifer,,,N,WP;GL,Y
+kea,kea,,nature,alpine parrot,,,N,WP;GL,Y
+kereru,kererū,,nature,wood pigeon,wood pigeon,also a place name,N,WP,Y
+kokako,kōkako,,nature,wattlebird,,,N,WP,Y
+kowhai,kōwhai,,nature,flowering tree,,,N,WP,Y
+mako,mako,,nature,shark,,,N,WP,Y
+mamaku,mamaku,,nature,black tree fern,black tree fern,,N,WP,Y
+moa,moa,,nature,extinct giant bird,,,N,WP,Y
+ponga,ponga,punga,nature,silver fern,silver fern,,N,WP,Y
+pohutukawa,pōhutukawa,,nature,flowering coastal tree,Christmas tree,,N,WP;GL,Y
+pukeko,pūkeko,,nature,swamp hen,swamp hen,,N,WP,Y
+rata,rātā,,nature,flowering tree,,'pro rata'; surname Rata,N,WP,Y
+rimu,rimu,,nature,red pine,red pine,,N,WP,Y
+takahe,takahē,,nature,rare flightless bird,,,N,WP,Y
+totara,tōtara,,nature,evergreen tree,,,N,WP,Y
+tuatara,tuatara,,nature,reptile,,,N,WP;GL,Y
+tui,tūī,,nature,parson bird,parson bird,brand / personal names,N,WP,Y
+weka,weka,,nature,flightless rail,woodhen,,N,WP,Y
+weta,wētā,,nature,large insect,,,N,WP;GL,Y
+wheki,whekī,,nature,tree fern,,,N,WP,Y
+manuka,mānuka,,nature,tea tree,tea tree,,N,GL,Y
+kanuka,kānuka,,nature,white tea tree,,,N,AD,Y
+nikau,nīkau,,nature,native palm,,,N,AD,Y
+matai,mātai,,nature,black pine,black pine,,N,AD,Y
+miro,miro,,nature,native conifer,,,N,AD,Y
+toetoe,toetoe,toitoi,nature,native grass,,,N,GL;TG,Y
+harakeke,harakeke,,nature,flax,flax,,N,AD,Y
+karaka,karaka,,nature,native tree,,,N,AD,Y
+ruru,ruru,,nature,native owl,morepork,,N,AD,Y
+korimako,korimako,,nature,bellbird,bellbird,,N,TG,Y
+tohora,tohorā,,nature,whale,whale,,N,TG,Y
+piripiri,piripiri,,nature,burr plant,biddy-bid,,N,WP,Y
+raupo,raupō,,nature,bulrush,bulrush,,N,AD,Y
+tawa,tawa,,nature,native tree,,,N,AD,Y
+puriri,pūriri,,nature,native tree,,,N,AD,Y
+kawakawa,kawakawa,,nature,pepper tree,,,N,AD,Y
+koromiko,koromiko,,nature,shrub (hebe),hebe,,N,AD,Y
+kiore,kiore,,nature,Polynesian rat,,,N,AD,Y
+akeake,akeake,,nature,native shrub / forever,,,N,TG,Y
+aotearoa,Aotearoa,,proper,New Zealand,New Zealand,proper noun,Y,WP;GL,Y
+waitangi,Waitangi,,proper,Treaty / place of Waitangi,,proper noun,Y,AD,Y
+matariki,Matariki,,proper,Pleiades / Māori new year,Pleiades,proper noun,Y,WP,Y
+kingitanga,Kīngitanga,,proper,Māori King Movement,King Movement,proper noun,Y,WP,Y
+tamaki makaurau,Tāmaki Makaurau,,proper,Auckland,Auckland,proper noun,Y,GL,Y
+te upoko o te ika,Te Upoko o te Ika,,proper,Wellington region / radio station,Wellington,proper noun,Y,GL;TG,Y
+te whanganui a tara,Te Whanganui-a-Tara,,proper,Wellington,Wellington,proper noun,Y,AD,Y
+mana motuhake,Mana Motuhake,,proper,Māori political party,,proper noun,Y,GL,Y
+te karere,Te Karere,,proper,Māori TV news programme,,proper noun,Y,GL;TG,Y
+nga korero o te wa,Ngā Kōrero o te Wā,,proper,radio news programme,,proper noun,Y,GL;TG,Y
+te reo o aotearoa,Te Reo o Aotearoa,,proper,programme name,,proper noun,Y,GL;TG,Y
+te puni kokiri,Te Puni Kōkiri,,proper,Ministry of Māori Development,,proper noun,Y,GL,Y
+ka awatea,Ka Awatea,,proper,government report (1991),,proper noun,Y,GL,Y
+whitireia,Whitireia,,proper,polytechnic name,,proper noun,Y,GL;TG,Y
+hoani waititi,Hoani Waititi,,proper,leader / school name,,proper noun,Y,GL,Y
+atairangikaahu,Te Atairangikaahu,atairangi,proper,the Māori Queen,,proper noun,Y,GL,Y
+ngati,Ngāti,,proper,tribal-name prefix (Ngāti X),,proper noun; tribal name,Y,AD,Y
+ngai,Ngāi,,proper,tribal-name prefix (Ngāi Tahu etc.),,proper noun; tribal name,Y,AD,Y
+ngaire,Ngaire,,proper,woman's name,,proper noun; personal name,Y,WP,Y
+te,te,,function,the (sg.),,code-switch marker only,N,GL,N
+nga,ngā,,function,the (pl.),,code-switch marker only,N,GL,N
+ko,ko,,function,focus particle,,code-switch marker only,N,GL,N
+kei,kei,,function,at / in,,code-switch marker only,N,GL,N
+ki,ki,,function,to / into,,code-switch marker only,N,GL,N
+mai,mai,,function,towards speaker,,code-switch marker only,N,GL,N
+atu,atu,,function,away from speaker,,code-switch marker only,N,AD,N
+nei,nei,,function,here / this,,code-switch marker only,N,GL,N
+ia,ia,,function,he / she,,code-switch marker only,N,GL,N
+koe,koe,,function,you (sg.),,code-switch marker only,N,GL,N
+koutou,koutou,,function,you (pl.),,code-switch marker only,N,GL,N
+tatou,tātou,,function,we (incl.),,code-switch marker only,N,AD,N
+taku,taku,,function,my,,code-switch marker only,N,GL,N
+tenei,tēnei,,function,this,,code-switch marker only,N,GL,N
+konei,konei,,function,here,,code-switch marker only,N,GL,N
+kona,kona,,function,there (near you),,code-switch marker only,N,GL,N
+reira,reira,,function,there,,code-switch marker only,N,GL,N
+anei,anei,,function,here is,,code-switch marker only,N,GL,N
+katoa,katoa,,function,all,,code-switch marker only,N,GL,N
+kaore,kāore,,function,no / not,,code-switch marker only,N,GL,N
+kao,kāo,,function,no,,code-switch marker only,N,GL,N
+tino,tino,,function,very,,code-switch marker only,N,GL,N
+nui,nui,,function,big,,code-switch marker only,N,GL,N
+hou,hou,,function,new,,code-switch marker only,N,GL,N
+pehea,pēhea,,function,how,,code-switch marker only,N,GL,N
+penei,pēnei,,function,like this,,code-switch marker only,N,GL,N
+haere,haere,,function,go / come,,code-switch marker only,N,GL,N
+ora,ora,,function,alive / well,,code-switch marker only,N,GL,N
+pai,pai,,function,good,,code-switch marker only,N,GL,N
+whakarongo,whakarongo,,function,listen,,code-switch marker only,N,GL,N
+kainga,kāinga,,culture,home / village,village,,N,WC,Y
+kaitiakitanga,kaitiakitanga,,culture,guardianship / stewardship,guardianship,,N,WC,Y
+pepeha,pepeha,,culture,tribal saying / introduction,,,N,WC,Y
+whangai,whāngai,,culture,customary adoption / foster child,foster child,,N,WC,Y
+hauora,hauora,,culture,health / wellbeing,health,,N,WC,Y
+ahi ka,ahi kā,,culture,continuous occupation (land rights),,,N,WC,Y
+taua,taua,,culture,war party,war party,,N,WC,Y
+takatapui,takatāpui,,people,LGBT Māori person,,modern term (likely absent from 1990s corpora),N,WC,Y
+tangata tiriti,tangata tiriti,,people,people here by right of the Treaty,,modern term (likely absent from 1990s corpora),N,WC,Y
+kotuku,kōtuku,,nature,white heron,white heron,also a place name,N,WC,Y
+kotare,kōtare,,nature,kingfisher,kingfisher,,N,WC,Y
+kekeno,kekeno,,nature,fur seal,fur seal,,N,WC,Y
+korora,kororā,,nature,little blue penguin,blue penguin,,N,WC,Y
+inanga,īnanga,,food,whitebait species,whitebait,,N,WC,Y
+koura,kōura,,food,freshwater crayfish / rock lobster,crayfish,,N,WC,Y
+patiki,pātiki,,food,flounder,flounder,,N,WC,Y
+pekapeka,pekapeka,,nature,native bat,bat,,N,WC,Y
+karoro,karoro,,nature,black-backed gull,black-backed gull,,N,WC,Y
+pipiwharauroa,pīpīwharauroa,,nature,shining cuckoo,shining cuckoo,,N,WC,Y
+hinau,hīnau,,nature,native tree,,,N,WC,Y
+horoeka,horoeka,,nature,lancewood,lancewood,,N,WC,Y
+kamahi,kāmahi,,nature,native tree,,,N,WC,Y
+kiekie,kiekie,,nature,climbing plant,,,N,WC,Y
+ngaio,ngaio,,nature,coastal tree,,also personal name (e.g. Ngaio Marsh),N,WC,Y
+pingao,pīngao,,nature,golden sand sedge,,,N,WC,Y
+kumarahou,kūmarahou,,nature,medicinal shrub,,,N,WC,Y
+karengo,karengo,,food,edible seaweed,,,N,WC,Y
+kakahi,kākahi,,food,freshwater mussel,freshwater mussel,,N,WC,Y
+otautahi,Ōtautahi,,proper,Christchurch,Christchurch,proper noun,Y,WC,Y
+otepoti,Ōtepoti,,proper,Dunedin,Dunedin,proper noun,Y,WC,Y
+kawa,kawa,,culture,marae protocol,protocol,also plant name kawakawa; names,N,SW,Y
+manuhiri,manuhiri,,culture,visitors / guests,guests,,N,SW,Y
+wero,wero,,culture,ceremonial challenge,challenge,,N,SW,Y
+matauranga,mātauranga,,culture,knowledge,knowledge,,N,SW;TG,Y
+noho,noho,,culture,stay (as in noho marae),stay,,N,SW;TG,Y
+kingite,Kingite,,proper,supporter of the King Movement (English-derived hybrid),,proper noun; hybrid formation,Y,SW,Y
+aha,aha,,function,what,,code-switch marker only,N,SW;TG,N
+hea,hea,,function,where,,code-switch marker only,N,SW;TG,N
+ana,ana,,function,continuous-aspect particle / his-her,,code-switch marker only; also a name,N,SW;TG,N
+engari,engari,,function,but,,code-switch marker only,N,SW;TG,N
+tonu,tonu,,function,still / continually,,code-switch marker only,N,SW;TG,N
+rua,rua,,function,two,,code-switch marker only,N,GL;TG,N
+tera,tērā,,function,that,,code-switch marker only,N,TG,N
+kua,kua,,function,perfect-aspect particle,,code-switch marker only,N,TG,N
+mea,mea,,function,thing / say,,code-switch marker only,N,TG,N
+mo,mō,,function,for / about,,code-switch marker only,N,GL;TG,N
+he,he,,function,a / some,,English homograph — never use alone,N,TG,N
+no,nō,,function,from / belonging to,,English homograph — never use alone,N,TG,N
+i,i,,function,past / object particle,,English homograph — never use alone,N,TG,N
+e,e,,function,vocative / non-past particle,,English homograph — never use alone,N,TG,N
+na,nā,,function,by / belonging to,,code-switch marker only,N,TG,N
+ao,ao,,function,world / dawn,,code-switch marker only,N,GL;TG,N
+au,au,,function,I / me,,code-switch marker only,N,TG,N
+kirikiriroa,Kirikiriroa,,proper,Māori name for Hamilton,Hamilton,proper noun; dual place name,Y,PN,Y
+maungawhau,Maungawhau,,proper,Māori name for Mount Eden,Mount Eden,proper noun; dual place name,Y,PN,Y
+maungakiekie,Maungakiekie,,proper,Māori name for One Tree Hill,One Tree Hill,proper noun; dual place name,Y,PN,Y
+whakaari,Whakaari,,proper,Māori name for White Island,White Island,proper noun; dual place name,Y,PN,Y
+te ika a maui,Te Ika-a-Māui,,proper,Māori name for North Island,North Island,proper noun; dual place name,Y,PN,Y
+te wai pounamu,Te Wai Pounamu,,proper,Māori name for South Island,South Island,proper noun; dual place name,Y,PN,Y
+te moananui a kiwa,Te Moananui-a-Kiwa,moana nui a kiwa,proper,Māori name for Pacific Ocean,Pacific Ocean,proper noun; dual place name,Y,PN,Y
+tikapa moana,Tīkapa Moana,,proper,Māori name for Hauraki Gulf,Hauraki Gulf,proper noun; dual place name,Y,PN,Y
+te tai poutini,Te Tai Poutini,,proper,Māori name for West Coast,West Coast,proper noun; dual place name,Y,PN,Y
+mauao,Mauao,,proper,Māori name for Mount Maunganui,Mount Maunganui,proper noun; dual place name,Y,WC,Y
+aoraki,Aoraki,,proper,Māori name for Mount Cook,Mount Cook,proper noun; dual place name,Y,WP,Y
+kimihia,Kimihia,,proper,name of a training scheme,,proper noun,Y,TG,Y
+rokaroka,rokaroka,,other,farm implement (check),,gloss unverified,N,TG,Y
+rewanga,rewanga,,food,possibly rēwena bread (check),,gloss unverified,N,TG,Y
+muriwhenua,Muriwhenua,,proper,tribal region / land claim,,proper noun,Y,TG,Y
+hamoa,Hāmoa,,proper,Samoa,,proper noun,Y,TG,Y
+mate,mate,,other,death / sick,,English homograph — counted only where WSC-tagged,N,TG,TAG
+ata,ata,,other,morning / reflection,,English homograph — counted only where WSC-tagged,N,TG,TAG
+hope,hope,,other,waist / main body of army,,English homograph — counted only where WSC-tagged,N,TG,TAG
+irirangi,irirangi,,culture,radio,,,N,TG,Y
+pukeahu,Pukeahu,,proper,place name (Wellington),,proper noun,Y,TG,Y
+kau,kau,,other,to swim / cow / only,,several senses,N,TG,Y
+ma,mā,,function,white / for / and,,code-switch marker only,N,TG,N
+ngapua,ngapua,,other,unclear; possibly a name (check),,gloss unverified,N,TG,Y
+makarere,makarere,,other,unclear (check),,gloss unverified,N,TG,Y
+tutunihunga,Tutunihunga,,proper,name / title,,proper noun,Y,TG,Y
+tiritaua,tiritaua,,culture,process term (check),,gloss unverified,N,TG,Y
+uri,uri,,people,descendants,,,N,TG,Y
+patere,pātere,,culture,chant (WSC has English plural 'pateres'),,,N,TG,Y
+whai,whai,,culture,string game / to pursue,,,N,TG,Y
+powhanga,powhanga,,other,unclear (check),,gloss unverified,N,TG,Y
+mokai,mōkai,,people,pet / slave,,,N,TG,Y
+pae,pae,,other,horizon / perch / ridge,,English homograph — counted only where WSC-tagged,N,TG,TAG
+whakatauaki,whakataukī,,culture,proverb,,,N,TG,Y
+koho,koho,,other,unknown: seafood or place name? (WSC transcription uncertain <?>),,gloss unverified; transcription uncertain,N,TG,Y
+ruatoki,Rūātoki,,proper,place name,,proper noun,Y,TG,Y
+kopukorekore,Kopukorekore,,proper,programme name,,proper noun,Y,TG,Y
+ngawe,ngawe,,other,unclear (check),,gloss unverified,N,TG,Y
+ti,tī,,nature,cabbage tree,,also Ti (titanium) / musical note,N,TG,Y
+te ati awa,Te Ati Awa,,proper,Te Āti Awa (iwi),,proper noun,Y,TG,Y
+hu ata,hu ata,,phrase,tagged Māori phrase (x2 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+te upoko,Te Upoko,,proper,"Te Upoko (o te Ika), radio station",,proper noun,Y,TG,Y
+toi te kupu,toi te kupu,,phrase,tagged Māori phrase (x2 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+kaiarahi reo,kaiarahi reo,,people,Māori language teacher / assistant,,,N,TG,Y
+ngakau maori,ngakau maori,,phrase,tagged Māori phrase (x2 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+ra ngati ranana,ra ngati ranana,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+he ingoa mai rano,he ingoa mai rano,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+poaka whakahua,poaka whakahua,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+kua hoha ke ia,kua hoha ke ia,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+mohere tapu,mohere tapu,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+rapata wahawaha,Rapata Wahawaha,,proper,personal name / title,,proper noun,Y,TG,Y
+weitama whaikai,Weitama Whaikai,,proper,personal name,,proper noun,Y,TG,Y
+to te hihi,to te hihi,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+kei hea whiria,kei hea whiria,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+hiko mai kiato tutu,hiko mai kiato tutu,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+tahia tatua,tahia tatua,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+timata maehe,timata maehe,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+manaki tauira,manaki tauira,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+awhina wahine,awhina wahine,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+te ano ma,te ano ma,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+tai tau toko,tai tau toko,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+nau mai haere mai,nau mai haere mai,,greeting,welcome (formal),,,N,TG,Y
+he maori rongonui,he maori rongonui,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+po whakangahau,po whakangahau,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+te ao tawhito,te ao tawhito,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+taperenui whare wananga,taperenui whare wananga,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+paki waitara,paki waitara,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+tuhonohono tangata,tuhonohono tangata,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+koina te,koina te,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+mohio te korero,mohio te korero,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+whakapakehahia whakapakeha,whakapakehahia whakapakeha,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+whakamaorihia tenei korero,whakamaorihia tenei korero,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+pai marere,pai marere,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+ko wai tana wahine,ko wai tana wahine,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+te pou o mangatawhiri,Te Pou O Mangatawhiri,,proper,name,,proper noun,Y,TG,Y
+pumanawa haora,pumanawa haora,,phrase,tagged Māori phrase (x1 in WSC),,multi-word Māori stretch — likely code-switch,N,TG,Y
+manatu maori hui,Manatu Maori Hui,,proper,Ministry of Māori Affairs hui,,proper noun,Y,TG,Y
+kia tupato,kia tupato,,greeting,be careful,,,N,TG,Y
+pou tokomanawa,pou tokomanawa,,culture,central post of a meeting house,,,N,TG,Y
+tuku,tuku,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+iho,iho,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+rokiroki,rokiroki,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+pirangi,pirangi,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+take,take,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only; English homograph,N,TG,N
+ta,ta,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only; English homograph,N,TG,N
+rere,rere,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+whakahaere,whakahaere,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+pumau,pumau,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+pakepakeha,pakepakeha,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+tia,tia,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+horou,horou,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+tatahi,tatahi,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+tina,tina,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only; English homograph,N,TG,N
+tu,tu,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only; English homograph,N,TG,N
+matau,matau,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+paraoa,paraoa,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+ripene,ripene,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+mahou,mahou,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+pea,pea,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only; English homograph,N,TG,N
+kare,kare,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+piringa,piringa,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+mita,mita,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+ahuatanga,ahuatanga,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+ahua,ahua,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+uaua,uaua,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+wha,wha,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+tekau,tekau,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+momo,momo,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+whakamatautau,whakamatautau,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+pohatu,pohatu,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+marama,marama,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+tae,tae,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only; English homograph,N,TG,N
+pikitia,pikitia,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+pepa,pepa,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+hai,hai,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+taho,taho,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+ngoi,ngoi,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+tehea,tehea,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+takahanga,takahanga,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+taima,taima,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+porangi,porangi,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+puna,puna,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+hoki,hoki,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only; English homograph,N,TG,N
+wakainga,wakainga,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+raro,raro,,function,WSC-tagged; occurs only inside Māori-language stretches,,code-switch marker only,N,TG,N
+hokianga,Hokianga,,proper,WSC-tagged name,,proper noun; WSC-tagged,Y,TG,Y
+taitokerau,Taitokerau,,proper,WSC-tagged name,,proper noun; WSC-tagged,Y,TG,Y
+ngata,Ngata,,proper,WSC-tagged name,,proper noun; WSC-tagged,Y,TG,Y
+whatua,Whatua,,proper,WSC-tagged name,,proper noun; WSC-tagged,Y,TG,Y
+tautahi,Tautahi,,proper,WSC-tagged name,,proper noun; WSC-tagged,Y,TG,Y
+kapu ti,kapu tī,,food,cup of tea (Māori word itself borrowed from English 'cup tea'),cup of tea,,N,AD,Y
+kapu kawhe,kapu kawhe,,food,cup of coffee (Māori word itself borrowed from English),cup of coffee,,N,AD,Y
+ti rakau,tī rākau,,culture,stick game / the sticks used for it,stick game,,N,AD,Y
+te kaha,Te Kaha,,proper,"place name (East Coast, Bay of Plenty)",,proper noun,Y,AD,Y
+moko (grandchild),moko,,people,grandchild (short for mokopuna),grandchild,,N,AD,SENSE
+moko (tattoo),moko,,culture,facial / body tattoo (tā moko),tattoo,,N,AD,SENSE
+kiwi (New Zealander),Kiwi,,ethnonym,"New Zealander / national (incl. 'kiwi dollar', teams)",New Zealander,ethnonym (report with and without),N,AD,SENSE
+kiwi (bird),kiwi,,nature,the bird (Apteryx),,,N,AD,SENSE
+moki,moki,,food,blue moki (edible coastal fish),,also personal name (Moki in F34) and 'Ngati Moki' (vessel name),N,SW,Y
+maire,maire,,nature,native tree (Nestegis),,also personal name (Maire),N,SW,Y
+mahoe,māhoe,,nature,whiteywood tree,whiteywood,also a place name,N,SW,Y
+tu tangata,Tū Tangata,,proper,"title: Tū Tangata, Dept of Māori Affairs magazine 1981-87 (verified: Papers Past; Te Puni Kōkiri)",,proper noun,Y,AD,Y
+te atawhai,Te Atawhai,,proper,"name of a place/unit at a college (DPF003, a notice is put up there); exact referent unverified",,proper noun,Y,AD,Y
+te huhu,Te Huhu,,proper,family name (the Te Huhu family),,joined on labelling site from DPP010:353,Y,SITE,Y
+te ahi ka,Te Ahi Kaa,,proper,,,joined on labelling site from D11:81,Y,SITE,Y
+whare kai,whare kai,wharekai,culture,dining hall (marae),,joined on labelling site from F15:851,N,SITE,Y
+kai whakautu,kai whakautu,,people,"responder (woman who replies to the karanga); kai- agentive prefix + whakautu 'respond', glossed in text",,joined on labelling site from F15:1232,N,SITE,Y
+kai karanga,kai karanga,,people,caller (woman who makes the karanga); Te Aka headword kaikaranga,,joined on labelling site from F15:1993,N,SITE,Y
+whare wananga,whare wānanga,,culture,traditional school of higher learning; university (Te Aka),,joined on labelling site from F26:1721,N,SITE,Y
+ahorangi,ahorangi,,people,"teacher of high standing, professor (Te Aka); F26: graduates of the whare wānanga",teacher,verified Te Aka word/82; added: any Māori word used in English counts,N,CORPUS,Y
+ahurewa,ahurewa,,people,sacred place for rituals; (F26) tohunga/teachers of tribal history (Te Aka word/103),,verified Te Aka; added: any Māori word used in English counts,N,CORPUS,Y
+pumanawa,pūmanawa,,other,"natural talent, intuitive cleverness (Te Aka word/6168)",talent,verified Te Aka; added: any Māori word used in English counts,N,CORPUS,Y
+namata,namata,,other,"ancient times (Te Aka word/4326); F26: traditional history, the past",,verified Te Aka; added: any Māori word used in English counts,N,CORPUS,Y
+haka powhiri,haka pōwhiri,,culture,welcome haka (Te Aka word/10757),,joined on labelling site from F35:896,N,SITE,Y
+haka taparahi,haka taparahi,,culture,ceremonial haka performed without weapons (Te Aka word/757),,joined on labelling site from F35:899,N,SITE,Y
+whare runanga,whare rūnanga,,culture,meeting house (Te Aka word/10154),,joined on labelling site from G06:72,N,SITE,Y
+pekerangi,pekerangi,,culture,outer palisade fence of a pā,outer fence,found in corpus (F29); Te Aka headword,N,CORPUS,Y
+tekoteko,tekoteko,,culture,carved figure on the gable of a meeting house (Te Aka word/7908),gable figure,found in corpus; Te Aka headword,N,CORPUS,Y
+pito,pito,,other,umbilical cord / navel; end,umbilical cord,found in corpus (K09); Te Aka headword; also in names (Te Pito),N,CORPUS,Y
+poupou,poupou,,culture,carved wall panel of a meeting house,wall panel,found in corpus; Te Aka headword,N,CORPUS,Y
+rewana,rēwana,rewena,food,bread made with potato yeast (Te Aka: rewana / rēwena),Maori bread,found in corpus (K02); Te Aka headword,N,CORPUS,Y
+mokemoke,mokemoke,,other,lonely,lonely,found in corpus (K09); Te Aka headword,N,CORPUS,Y
+tipua,tipua,,culture,supernatural being / goblin; strange,,found in corpus (K09); Te Aka headword,N,CORPUS,Y
+pakihi,pākihi,,nature,"barren, dried-up land (NZE pakihi: infertile swampy land)",,found in corpus (K43); Te Aka headword,N,CORPUS,Y
+hokonga,hokonga,,other,"buying, sale, trade",sale,found in corpus (J56); Te Aka headword,N,CORPUS,Y
+paepae,paepae,,culture,orators' bench on the marae,speakers' bench,found in corpus; Te Aka headword,N,CORPUS,Y
+wiri,wiri,,culture,trembling of the hands in Māori performance,quiver,found in corpus (F35); Te Aka headword,N,CORPUS,Y
+tohu,tohu,,other,"sign, mark",sign,found in corpus (K09); Te Aka headword; also a personal name (Tohu Kākahi),N,CORPUS,Y
+tiko,tiko,,other,excrement; to defecate (Te Aka word),,found in corpus (F12); Te Aka headword; Tiko also a fictional nation (A40),N,CORPUS,Y
+tutae,tūtae,,other,"dung, excrement",dung,found in corpus (F12); Te Aka headword,N,CORPUS,Y
+hariru,harirū,,greeting,to shake hands (Te Aka word/907),handshake,found in corpus (F15); Te Aka headword,N,CORPUS,Y
+mokihi,mōkihi,,culture,raft (of flax stalks or raupō),raft,found in corpus (F34); Te Aka headword,N,CORPUS,Y
+kokopu,kōkopu,,nature,"native freshwater fish, Galaxias spp.",native trout,found in corpus (F34); Te Aka headword,N,CORPUS,Y
+ngutu,ngutu,,other,lip,lip,found in corpus (F36); Te Aka headword,N,CORPUS,Y
+pikau,pīkau,,other,pack carried on the back,backpack,found in corpus (G12); Te Aka headword,N,CORPUS,Y
+panui,pānui,,other,"notice, announcement",notice,found in corpus (H07); Te Aka headword,N,CORPUS,Y
+tawheowheo,tāwheowheo,,nature,"Quintinia serrata, a native tree",,found in corpus (J02); Te Aka headword,N,CORPUS,Y
+taupata,taupata,,nature,"Coprosma repens, a native shrub",,found in corpus (J12); Te Aka headword,N,CORPUS,Y
+taurekareka,taurekareka,,people,slave,slave,found in corpus (J56); Te Aka headword,N,CORPUS,Y
+hupe,hūpē,,other,"mucus from the nose, snot",snot,found in corpus (K02); Te Aka headword,N,CORPUS,Y
+kaitoa,kaitoa,,greeting,interjection: serves you right / thank goodness,,found in corpus (K37); Te Aka headword,N,CORPUS,Y
+wharepaku,wharepaku,,culture,"toilet, lavatory",toilet,found in corpus (K53); Te Aka headword,N,CORPUS,Y
+makutu,mākutu,,culture,"sorcery, curse",curse,found in corpus (K73); Te Aka headword,N,CORPUS,Y
+huware,huware,,other,"spit, saliva",spit,found in corpus (K09); Te Aka headword,N,CORPUS,Y
+whanaungatanga,whanaungatanga,,culture,"relationship, kinship (Te Aka word/10068)",kinship,found in corpus (B09); Te Aka headword,N,CORPUS,Y
+takahi,takahi,,other,"to trample, walk over (land)",,found in corpus (F34); Te Aka headword,N,CORPUS,Y
+waka huia,waka huia,wakahuia,culture,treasure box (Te Aka word/9109),treasure box,found in corpus (F37); Te Aka headword,N,CORPUS,Y
+taki,taki,,culture,challenge dart laid down in the wero,dart,found in corpus (F15); Te Aka headword; Taki Rua theatre in WSC,N,CORPUS,Y
+ringa,ringa,,other,"arm, hand",hand,found in corpus (F35); Te Aka headword,N,CORPUS,Y
+ringa wera,ringa wera,,people,kitchen workers on the marae (Te Aka word/38518: kitchen work),kitchen workers,found in corpus (F15); Te Aka headword,N,CORPUS,Y
+waewae tapu,waewae tapu,,people,newcomer to a marae (Te Aka word/8979),newcomer,found in corpus (F15); Te Aka headword,N,CORPUS,Y

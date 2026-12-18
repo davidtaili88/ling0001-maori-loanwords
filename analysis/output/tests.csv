@@ -1,0 +1,198 @@
+measure,A,A n,A per10k,B,B n,B per10k,G2,p,sig,log2 ratio (A/B),note
+all: total,SPEECH,2353,23.08,WRITING,2501,24.74,5.91,0.015,*,-0.1,
+all: total,S-formal,467,31.94,S-informal,1066,14.67,174.75,6.8e-40,***,1.12,
+all: total,S-semiformal,820,55.78,S-informal,1066,14.67,733.05,1.9e-161,***,1.93,
+all: total,S-formal,467,31.94,S-semiformal,820,55.78,96.21,1e-22,***,-0.8,
+all: total,W-official/academic,500,23.07,W-press,345,18.48,10.14,0.0015,**,0.32,
+all: total,W-official/academic,500,23.07,W-general,1277,36.14,76.8,1.9e-18,***,-0.65,
+all: total,W-official/academic,500,23.07,W-fiction,379,14.92,41.43,1.2e-10,***,0.63,
+all: total,W-press,345,18.48,W-fiction,379,14.92,8.24,0.0041,**,0.31,
+all: total,W-general,1277,36.14,W-fiction,379,14.92,262.62,4.6e-59,***,1.28,
+all: total,S-formal,467,31.94,W-official/academic,500,23.07,25.35,4.8e-07,***,0.47,
+all: total,S-informal,1066,14.67,W-fiction,379,14.92,0.08,0.78,ns,-0.02,
+no_eth: total,SPEECH,1260,12.36,WRITING,1196,11.83,1.15,0.28,ns,0.06,
+no_eth: total,S-formal,178,12.17,S-informal,699,9.62,7.49,0.0062,**,0.34,
+no_eth: total,S-semiformal,383,26.05,S-informal,699,9.62,216.34,5.7e-49,***,1.44,
+no_eth: total,S-formal,178,12.17,S-semiformal,383,26.05,75.59,3.5e-18,***,-1.1,
+no_eth: total,W-official/academic,140,6.46,W-press,112,6.0,0.34,0.56,ns,0.11,
+no_eth: total,W-official/academic,140,6.46,W-general,687,19.44,175.85,3.9e-40,***,-1.59,
+no_eth: total,W-official/academic,140,6.46,W-fiction,257,10.12,18.93,1.4e-05,***,-0.65,
+no_eth: total,W-press,112,6.0,W-fiction,257,10.12,22.59,2e-06,***,-0.75,
+no_eth: total,W-general,687,19.44,W-fiction,257,10.12,86.92,1.1e-20,***,0.94,
+no_eth: total,S-formal,178,12.17,W-official/academic,140,6.46,31.74,1.8e-08,***,0.91,
+no_eth: total,S-informal,699,9.62,W-fiction,257,10.12,0.47,0.49,ns,-0.07,
+core: total,SPEECH,733,7.19,WRITING,721,7.13,0.02,0.88,ns,0.01,
+core: total,S-formal,60,4.1,S-informal,445,6.13,9.39,0.0022,**,-0.58,
+core: total,S-semiformal,228,15.51,S-informal,445,6.13,114.88,8.4e-27,***,1.34,
+core: total,S-formal,60,4.1,S-semiformal,228,15.51,103.6,2.5e-24,***,-1.92,
+core: total,W-official/academic,111,5.12,W-press,36,1.93,29.73,5e-08,***,1.41,
+core: total,W-official/academic,111,5.12,W-general,389,11.01,57.41,3.5e-14,***,-1.1,
+core: total,W-official/academic,111,5.12,W-fiction,185,7.28,8.82,0.003,**,-0.51,
+core: total,W-press,36,1.93,W-fiction,185,7.28,69.24,8.7e-17,***,-1.92,
+core: total,W-general,389,11.01,W-fiction,185,7.28,22.33,2.3e-06,***,0.6,
+core: total,S-formal,60,4.1,W-official/academic,111,5.12,1.95,0.16,ns,-0.32,
+core: total,S-informal,445,6.13,W-fiction,185,7.28,3.82,0.051,ns,-0.25,
+core_listed: total,SPEECH,687,6.74,WRITING,642,6.35,1.15,0.28,ns,0.08,
+core_listed: total,S-formal,57,3.9,S-informal,416,5.73,8.17,0.0043,**,-0.55,
+core_listed: total,S-semiformal,214,14.56,S-informal,416,5.73,108.59,2e-25,***,1.35,
+core_listed: total,S-formal,57,3.9,S-semiformal,214,14.56,96.05,1.1e-22,***,-1.9,
+core_listed: total,W-official/academic,104,4.8,W-press,30,1.61,32.93,9.5e-09,***,1.58,
+core_listed: total,W-official/academic,104,4.8,W-general,344,9.74,44.75,2.2e-11,***,-1.02,
+core_listed: total,W-official/academic,104,4.8,W-fiction,164,6.46,5.71,0.017,*,-0.43,
+core_listed: total,W-press,30,1.61,W-fiction,164,6.46,65.13,7e-16,***,-2.01,
+core_listed: total,W-general,344,9.74,W-fiction,164,6.46,19.54,9.9e-06,***,0.59,
+core_listed: total,S-formal,57,3.9,W-official/academic,104,4.8,1.62,0.2,ns,-0.3,
+core_listed: total,S-informal,416,5.73,W-fiction,164,6.46,1.67,0.2,ns,-0.17,
+core: culture,SPEECH,449,4.4,WRITING,321,3.18,20.26,6.8e-06,***,0.47,
+core: culture,S-formal,25,1.71,S-informal,271,3.73,17.32,3.2e-05,***,-1.13,
+core: culture,S-semiformal,153,10.41,S-informal,271,3.73,90.67,1.7e-21,***,1.48,
+core: culture,S-formal,25,1.71,S-semiformal,153,10.41,101.62,6.7e-24,***,-2.61,
+core: culture,W-official/academic,15,0.69,W-press,20,1.07,1.66,0.2,ns,-0.63,
+core: culture,W-official/academic,15,0.69,W-general,214,6.06,122.97,1.4e-28,***,-3.13,
+core: culture,W-official/academic,15,0.69,W-fiction,72,2.83,32.13,1.4e-08,***,-2.03,
+core: culture,W-press,20,1.07,W-fiction,72,2.83,17.35,3.1e-05,***,-1.4,
+core: culture,W-general,214,6.06,W-fiction,72,2.83,34.61,4e-09,***,1.1,
+core: culture,S-formal,25,1.71,W-official/academic,15,0.69,8.0,0.0047,**,1.3,
+core: culture,S-informal,271,3.73,W-fiction,72,2.83,4.52,0.034,*,0.4,
+core: ethnonym,SPEECH,0,0.0,WRITING,0,0.0,0,1,ns,-0.01,low expected count
+core: ethnonym,S-formal,0,0.0,S-informal,0,0.0,0,1,ns,2.31,low expected count
+core: ethnonym,S-semiformal,0,0.0,S-informal,0,0.0,0,1,ns,2.31,low expected count
+core: ethnonym,S-formal,0,0.0,S-semiformal,0,0.0,0,1,ns,0.01,low expected count
+core: ethnonym,W-official/academic,0,0.0,W-press,0,0.0,0,1,ns,-0.22,low expected count
+core: ethnonym,W-official/academic,0,0.0,W-general,0,0.0,0,1,ns,0.71,low expected count
+core: ethnonym,W-official/academic,0,0.0,W-fiction,0,0.0,0,1,ns,0.23,low expected count
+core: ethnonym,W-press,0,0.0,W-fiction,0,0.0,0,1,ns,0.44,low expected count
+core: ethnonym,W-general,0,0.0,W-fiction,0,0.0,0,1,ns,-0.48,low expected count
+core: ethnonym,S-formal,0,0.0,W-official/academic,0,0.0,0,1,ns,0.57,low expected count
+core: ethnonym,S-informal,0,0.0,W-fiction,0,0.0,0,1,ns,-1.52,low expected count
+core: food,SPEECH,20,0.2,WRITING,46,0.46,10.76,0.001,**,-1.21,
+core: food,S-formal,2,0.14,S-informal,10,0.14,0.0,0.99,ns,-0.01,low expected count
+core: food,S-semiformal,8,0.54,S-informal,10,0.14,7.47,0.0063,**,1.98,low expected count
+core: food,S-formal,2,0.14,S-semiformal,8,0.54,3.82,0.051,ns,-1.99,low expected count
+core: food,W-official/academic,6,0.28,W-press,7,0.38,0.3,0.58,ns,-0.44,
+core: food,W-official/academic,6,0.28,W-general,16,0.45,1.13,0.29,ns,-0.71,
+core: food,W-official/academic,6,0.28,W-fiction,17,0.67,3.88,0.049,*,-1.27,
+core: food,W-press,7,0.38,W-fiction,17,0.67,1.78,0.18,ns,-0.84,
+core: food,W-general,16,0.45,W-fiction,17,0.67,1.26,0.26,ns,-0.56,
+core: food,S-formal,2,0.14,W-official/academic,6,0.28,0.83,0.36,ns,-1.02,low expected count
+core: food,S-informal,10,0.14,W-fiction,17,0.67,16.33,5.3e-05,***,-2.28,
+core: greeting,SPEECH,68,0.67,WRITING,12,0.12,42.78,6.1e-11,***,2.49,
+core: greeting,S-formal,2,0.14,S-informal,52,0.72,9.11,0.0025,**,-2.39,
+core: greeting,S-semiformal,14,0.95,S-informal,52,0.72,0.85,0.36,ns,0.41,
+core: greeting,S-formal,2,0.14,S-semiformal,14,0.95,10.06,0.0015,**,-2.8,
+core: greeting,W-official/academic,0,0.0,W-press,0,0.0,0,1,ns,-0.22,low expected count
+core: greeting,W-official/academic,0,0.0,W-general,1,0.03,0.96,0.33,ns,-0.29,low expected count
+core: greeting,W-official/academic,0,0.0,W-fiction,11,0.43,13.57,0.00023,***,-4.23,
+core: greeting,W-press,0,0.0,W-fiction,11,0.43,12.12,0.0005,***,-4.01,low expected count
+core: greeting,W-general,1,0.03,W-fiction,11,0.43,13.38,0.00025,***,-3.94,
+core: greeting,S-formal,2,0.14,W-official/academic,0,0.0,3.64,0.057,ns,2.57,low expected count
+core: greeting,S-informal,52,0.72,W-fiction,11,0.43,2.55,0.11,ns,0.72,
+core: nature,SPEECH,58,0.57,WRITING,253,2.5,133.62,6.6e-31,***,-2.14,
+core: nature,S-formal,15,1.03,S-informal,32,0.44,6.47,0.011,*,1.22,
+core: nature,S-semiformal,11,0.75,S-informal,32,0.44,2.1,0.15,ns,0.76,
+core: nature,S-formal,15,1.03,S-semiformal,11,0.75,0.64,0.42,ns,0.46,
+core: nature,W-official/academic,77,3.55,W-press,8,0.43,54.96,1.2e-13,***,3.05,
+core: nature,W-official/academic,77,3.55,W-general,108,3.06,1.01,0.32,ns,0.22,
+core: nature,W-official/academic,77,3.55,W-fiction,60,2.36,5.67,0.017,*,0.59,
+core: nature,W-press,8,0.43,W-fiction,60,2.36,30.59,3.2e-08,***,-2.46,
+core: nature,W-general,108,3.06,W-fiction,60,2.36,2.62,0.11,ns,0.37,
+core: nature,S-formal,15,1.03,W-official/academic,77,3.55,24.86,6.2e-07,***,-1.79,
+core: nature,S-informal,32,0.44,W-fiction,60,2.36,62.39,2.8e-15,***,-2.42,
+core: other,SPEECH,25,0.25,WRITING,19,0.19,0.77,0.38,ns,0.38,
+core: other,S-formal,2,0.14,S-informal,20,0.28,1.08,0.3,ns,-1.01,low expected count
+core: other,S-semiformal,3,0.2,S-informal,20,0.28,0.25,0.62,ns,-0.43,low expected count
+core: other,S-formal,2,0.14,S-semiformal,3,0.2,0.2,0.66,ns,-0.58,low expected count
+core: other,W-official/academic,4,0.18,W-press,0,0.0,4.97,0.026,*,2.78,low expected count
+core: other,W-official/academic,4,0.18,W-general,5,0.14,0.15,0.69,ns,0.38,low expected count
+core: other,W-official/academic,4,0.18,W-fiction,10,0.39,1.79,0.18,ns,-1.09,
+core: other,W-press,0,0.0,W-fiction,10,0.39,11.02,0.0009,***,-3.88,low expected count
+core: other,W-general,5,0.14,W-fiction,10,0.39,3.76,0.053,ns,-1.48,
+core: other,S-formal,2,0.14,W-official/academic,4,0.18,0.12,0.73,ns,-0.43,low expected count
+core: other,S-informal,20,0.28,W-fiction,10,0.39,0.82,0.37,ns,-0.52,
+core: people,SPEECH,113,1.11,WRITING,70,0.69,9.82,0.0017,**,0.68,
+core: people,S-formal,14,0.96,S-informal,60,0.83,0.24,0.62,ns,0.21,
+core: people,S-semiformal,39,2.65,S-informal,60,0.83,28.36,1e-07,***,1.68,
+core: people,S-formal,14,0.96,S-semiformal,39,2.65,12.14,0.00049,***,-1.47,
+core: people,W-official/academic,9,0.42,W-press,1,0.05,6.22,0.013,*,2.95,low expected count
+core: people,W-official/academic,9,0.42,W-general,45,1.27,11.8,0.00059,***,-1.62,
+core: people,W-official/academic,9,0.42,W-fiction,15,0.59,0.72,0.4,ns,-0.51,
+core: people,W-press,1,0.05,W-fiction,15,0.59,10.76,0.001,**,-3.46,
+core: people,W-general,45,1.27,W-fiction,15,0.59,7.42,0.0064,**,1.11,
+core: people,S-formal,14,0.96,W-official/academic,9,0.42,3.95,0.047,*,1.21,
+core: people,S-informal,60,0.83,W-fiction,15,0.59,1.44,0.23,ns,0.48,
+core: phrase,SPEECH,0,0.0,WRITING,0,0.0,0,1,ns,-0.01,low expected count
+core: phrase,S-formal,0,0.0,S-informal,0,0.0,0,1,ns,2.31,low expected count
+core: phrase,S-semiformal,0,0.0,S-informal,0,0.0,0,1,ns,2.31,low expected count
+core: phrase,S-formal,0,0.0,S-semiformal,0,0.0,0,1,ns,0.01,low expected count
+core: phrase,W-official/academic,0,0.0,W-press,0,0.0,0,1,ns,-0.22,low expected count
+core: phrase,W-official/academic,0,0.0,W-general,0,0.0,0,1,ns,0.71,low expected count
+core: phrase,W-official/academic,0,0.0,W-fiction,0,0.0,0,1,ns,0.23,low expected count
+core: phrase,W-press,0,0.0,W-fiction,0,0.0,0,1,ns,0.44,low expected count
+core: phrase,W-general,0,0.0,W-fiction,0,0.0,0,1,ns,-0.48,low expected count
+core: phrase,S-formal,0,0.0,W-official/academic,0,0.0,0,1,ns,0.57,low expected count
+core: phrase,S-informal,0,0.0,W-fiction,0,0.0,0,1,ns,-1.52,low expected count
+core: proper,SPEECH,0,0.0,WRITING,0,0.0,0,1,ns,-0.01,low expected count
+core: proper,S-formal,0,0.0,S-informal,0,0.0,0,1,ns,2.31,low expected count
+core: proper,S-semiformal,0,0.0,S-informal,0,0.0,0,1,ns,2.31,low expected count
+core: proper,S-formal,0,0.0,S-semiformal,0,0.0,0,1,ns,0.01,low expected count
+core: proper,W-official/academic,0,0.0,W-press,0,0.0,0,1,ns,-0.22,low expected count
+core: proper,W-official/academic,0,0.0,W-general,0,0.0,0,1,ns,0.71,low expected count
+core: proper,W-official/academic,0,0.0,W-fiction,0,0.0,0,1,ns,0.23,low expected count
+core: proper,W-press,0,0.0,W-fiction,0,0.0,0,1,ns,0.44,low expected count
+core: proper,W-general,0,0.0,W-fiction,0,0.0,0,1,ns,-0.48,low expected count
+core: proper,S-formal,0,0.0,W-official/academic,0,0.0,0,1,ns,0.57,low expected count
+core: proper,S-informal,0,0.0,W-fiction,0,0.0,0,1,ns,-1.52,low expected count
+"core, Pakeha speakers only",S-formal,21,1.79,S-informal,67,1.39,0.98,0.32,ns,0.37,
+"core, Pakeha speakers only",S-semiformal,35,4.81,S-informal,67,1.39,29.91,4.5e-08,***,1.79,
+"core, Pakeha speakers only",S-formal,21,1.79,S-semiformal,35,4.81,13.42,0.00025,***,-1.43,
+word: kia ora,SPEECH,23,0.23,WRITING,5,0.05,12.38,0.00043,***,2.19,
+word: wahine,SPEECH,13,0.13,WRITING,2,0.02,8.92,0.0028,**,2.69,
+word: ae,SPEECH,47,0.46,WRITING,0,0.0,64.74,8.5e-16,***,6.54,
+word: aotearoa,SPEECH,13,0.13,WRITING,57,0.56,30.24,3.8e-08,***,-2.15,
+word: maori,SPEECH,885,8.68,WRITING,1007,9.96,8.99,0.0027,**,-0.2,
+word: pakeha,SPEECH,98,0.96,WRITING,220,2.18,49.11,2.4e-12,***,-1.18,
+word: kiwi,SPEECH,101,0.99,WRITING,75,0.74,3.63,0.057,ns,0.42,
+word: tapu,SPEECH,21,0.21,WRITING,8,0.08,5.93,0.015,*,1.38,
+word: waitangi,SPEECH,37,0.36,WRITING,67,0.66,9.05,0.0026,**,-0.87,
+word: tikanga,SPEECH,18,0.18,WRITING,0,0.0,24.79,6.4e-07,***,5.16,
+word: hui,SPEECH,32,0.31,WRITING,11,0.11,10.52,0.0012,**,1.53,
+word: te reo,SPEECH,18,0.18,WRITING,0,0.0,24.79,6.4e-07,***,5.16,
+word: marae,SPEECH,93,0.91,WRITING,42,0.42,19.31,1.1e-05,***,1.13,
+word: iwi,SPEECH,17,0.17,WRITING,7,0.07,4.21,0.04,*,1.27,
+word: te karere,SPEECH,5,0.05,WRITING,11,0.11,2.36,0.12,ns,-1.15,
+word: kauri,SPEECH,1,0.01,WRITING,14,0.14,13.56,0.00023,***,-3.82,
+word: whare,SPEECH,13,0.13,WRITING,8,0.08,1.16,0.28,ns,0.69,
+word: manuka,SPEECH,13,0.13,WRITING,12,0.12,0.03,0.86,ns,0.1,
+word: mana,SPEECH,16,0.16,WRITING,24,0.24,1.68,0.19,ns,-0.6,
+word: kura kaupapa,SPEECH,22,0.22,WRITING,0,0.0,30.3,3.7e-08,***,5.45,
+word: kaumatua,SPEECH,12,0.12,WRITING,6,0.06,1.99,0.16,ns,0.99,
+word: kohanga reo,SPEECH,25,0.25,WRITING,1,0.01,27.35,1.7e-07,***,4.63,
+word: whanau,SPEECH,35,0.34,WRITING,2,0.02,35.44,2.6e-09,***,4.12,
+word: ngati,SPEECH,45,0.44,WRITING,53,0.52,0.73,0.39,ns,-0.25,
+word: whakapapa,SPEECH,22,0.22,WRITING,9,0.09,5.51,0.019,*,1.28,
+word: korero,SPEECH,27,0.26,WRITING,2,0.02,25.43,4.6e-07,***,3.74,
+word: waka,SPEECH,21,0.21,WRITING,2,0.02,18.13,2.1e-05,***,3.38,
+word: mana motuhake,SPEECH,24,0.24,WRITING,2,0.02,21.75,3.1e-06,***,3.57,
+word: tino rangatiratanga,SPEECH,15,0.15,WRITING,0,0.0,20.66,5.5e-06,***,4.89,
+word: taki,SPEECH,9,0.09,WRITING,11,0.11,0.22,0.64,ns,-0.3,
+word: tawa,SPEECH,14,0.14,WRITING,3,0.03,7.63,0.0058,**,2.21,
+word: kai,SPEECH,7,0.07,WRITING,17,0.17,4.39,0.036,*,-1.29,
+word: ne,SPEECH,17,0.17,WRITING,0,0.0,23.42,1.3e-06,***,5.07,
+word: aroha,SPEECH,12,0.12,WRITING,5,0.05,2.91,0.088,ns,1.25,
+word: toa,SPEECH,16,0.16,WRITING,7,0.07,3.54,0.06,ns,1.18,
+word: rimu,SPEECH,2,0.02,WRITING,26,0.26,24.62,7e-07,***,-3.71,
+word: takahe,SPEECH,3,0.03,WRITING,13,0.13,6.83,0.009,**,-2.13,
+word: tangi,SPEECH,5,0.05,WRITING,13,0.13,3.75,0.053,ns,-1.39,
+word: wai,SPEECH,7,0.07,WRITING,12,0.12,1.38,0.24,ns,-0.79,
+word: hokianga,SPEECH,6,0.06,WRITING,14,0.14,3.36,0.067,ns,-1.24,
+word: pa,SPEECH,16,0.16,WRITING,42,0.42,12.31,0.00045,***,-1.41,
+word: moa,SPEECH,2,0.02,WRITING,45,0.45,48.99,2.6e-12,***,-4.5,
+word: reo,SPEECH,15,0.15,WRITING,0,0.0,20.66,5.5e-06,***,4.89,
+word: haka,SPEECH,4,0.04,WRITING,20,0.2,11.79,0.0006,***,-2.33,
+word: pohutukawa,SPEECH,1,0.01,WRITING,20,0.2,21.24,4.1e-06,***,-4.33,
+word: tangata whenua,SPEECH,1,0.01,WRITING,20,0.2,21.24,4.1e-06,***,-4.33,
+word: tuatara,SPEECH,12,0.12,WRITING,5,0.05,2.91,0.088,ns,1.25,
+word: kakapo,SPEECH,2,0.02,WRITING,29,0.29,28.38,1e-07,***,-3.87,
+word: tohunga,SPEECH,0,0.0,WRITING,17,0.17,23.72,1.1e-06,***,-5.1,
+word: manuhiri,SPEECH,0,0.0,WRITING,17,0.17,23.72,1.1e-06,***,-5.1,
+word: kingite,SPEECH,0,0.0,WRITING,15,0.15,20.93,4.8e-06,***,-4.92,

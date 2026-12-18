@@ -1,0 +1,46 @@
+1. SPEECH vs WRITING, per-text rates of core loanwords (per 10k words)
+  SPEECH     units= 551  mean=  5.88  median=  0.00  units with 0 hits=83%
+  WRITING    units= 500  mean=  7.19  median=  0.00  units with 0 hits=76%
+  Mann-Whitney U=129220  p=0.0133
+  texts of 1800-2300 words only: >=1 core loanword in 15% of 302 spoken vs 24% of 491 written texts  (Fisher exact p=0.00287)
+  Mann-Whitney on those texts p=0.00826
+  SPEECH: top 10 texts hold 292/733 (40%) of core hits
+  WRITING: top 10 texts hold 313/721 (43%) of core hits
+
+2. SEVEN REGISTERS, per-text rates
+  S-formal   units= 101  mean=  4.57  median=  0.00  units with 0 hits=83%
+  S-semiformal units=  61  mean= 15.70  median=  0.00  units with 0 hits=54%
+  S-informal units= 389  mean=  4.67  median=  0.00  units with 0 hits=88%
+  W-press    units=  88  mean=  1.95  median=  0.00  units with 0 hits=82%
+  W-official/academic units= 110  mean=  5.14  median=  0.00  units with 0 hits=85%
+  W-general  units= 176  mean= 11.03  median=  0.00  units with 0 hits=76%
+  W-fiction  units= 126  mean=  7.28  median=  0.00  units with 0 hits=65%
+  pairwise within speech (Mann-Whitney):
+    S-formal vs S-semiformal: U=2162 p=5.83e-05
+    S-formal vs S-informal: U=20487 p=0.26
+    S-semiformal vs S-informal: U=15848 p=1.02e-10
+  pairwise within writing (Mann-Whitney):
+    W-press vs W-official/academic: U=4935 p=0.713
+    W-press vs W-general: U=7038 p=0.0983
+    W-press vs W-fiction: U=4422 p=0.00149
+    W-official/academic vs W-general: U=8714 p=0.0447
+    W-official/academic vs W-fiction: U=5582 p=0.000761
+    W-general vs W-fiction: U=10120 p=0.106
+
+3. MAORI vs PAKEHA SPEAKERS, per-speaker rates (speakers with >= 100 words)
+  Maori      units= 163  mean= 29.97  median= 14.94  units with 0 hits=45%
+             speakers using >=1 core loanword: 55%
+  Pakeha     units= 815  mean=  1.91  median=  0.00  units with 0 hits=95%
+             speakers using >=1 core loanword: 5%
+  Mann-Whitney U=100335  p=5.73e-67
+  pooled rate ratio Maori/Pakeha = 19.0
+  top 5 Maori speakers produce 147/573 (26%) of Maori-speaker hits
+  without top 5 Maori speakers:  27.32 vs   1.84 per 10k  G2= 885.54  p=1.36e-194  ratio 14.9
+
+4. CATEGORIES, speech vs writing (pooled G2, core)
+  culture   n= 449 vs  321    4.40 vs   3.18 per 10k  G2=  20.26  p=6.75e-06
+  food      n=  20 vs   46    0.20 vs   0.46 per 10k  G2=  10.76  p=0.00104
+  greeting  n=  68 vs   12    0.67 vs   0.12 per 10k  G2=  42.78  p=6.13e-11
+  nature    n=  58 vs  253    0.57 vs   2.50 per 10k  G2= 133.62  p=6.61e-31
+  other     n=  25 vs   19    0.25 vs   0.19 per 10k  G2=   0.77  p=0.381
+  people    n= 113 vs   70    1.11 vs   0.69 per 10k  G2=   9.82  p=0.00172

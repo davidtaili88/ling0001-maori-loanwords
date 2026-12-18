@@ -1,0 +1,103 @@
+Word list: 398 counted entries (7 WSC-tag-only; 4 sense splits)
+Raw matches: 5233; auto-excluded: 84 {"'pas' (French / not pa)": 7, 'Te Aroha (place name)': 16, 'Press Association dateline': 61}; uncertain transcription <?> counted but kept out of core: 81; manually dropped: 295; manually confirmed/reclassified: 4733; labelled 'other': 53 (per-hit choice where given, else noncore); assigned a sense: 32; kept: 4854
+  of kept: ethnonym 2398, proper noun 919, code-switch 167, other flags to check 24
+
+register                 words texts   all   /10k no_eth   /10k  core   /10k c_listed   /10k core types %texts>=1
+S-formal                146223   101   467  31.94    178  12.17    60    4.1       57    3.9         22       17%
+S-semiformal            147002    61   820  55.78    383  26.05   228  15.51      214  14.56         55       46%
+S-informal              726481   389  1066  14.67    699   9.62   445   6.13      416   5.73         96       12%
+W-press                 186639    88   345  18.48    112    6.0    36   1.93       30   1.61         18       18%
+W-official/academic     216740   110   500  23.07    140   6.46   111   5.12      104    4.8         43       15%
+W-general               353362   176  1277  36.14    687  19.44   389  11.01      344   9.74         93       24%
+W-fiction               253999   126   379  14.92    257  10.12   185   7.28      164   6.46         84       35%
+SPEECH                 1019706   551  2353  23.08   1260  12.36   733   7.19      687   6.74        128       17%
+WRITING                1010740   500  2501  24.74   1196  11.83   721   7.13      642   6.35        164       24%
+
+WWC by section (core per 10k): A 1.72, B 2.26, C 1.93, D 1.47, E 10.65, F 25.71, G 4.88, H 3.51, J 5.74, KL 7.28
+
+Core rate per 10k by category:
+category      S:formal S:semiforma  S:informal     W:press W:official/   W:general   W:fiction      SPEECH     WRITING
+culture           1.71       10.41        3.73        1.07        0.69        6.06        2.83         4.4        3.18
+ethnonym           0.0         0.0         0.0         0.0         0.0         0.0         0.0         0.0         0.0
+food              0.14        0.54        0.14        0.38        0.28        0.45        0.67         0.2        0.46
+greeting          0.14        0.95        0.72         0.0         0.0        0.03        0.43        0.67        0.12
+nature            1.03        0.75        0.44        0.43        3.55        3.06        2.36        0.57         2.5
+other             0.14         0.2        0.28         0.0        0.18        0.14        0.39        0.25        0.19
+people            0.96        2.65        0.83        0.05        0.42        1.27        0.59        1.11        0.69
+phrase             0.0         0.0         0.0         0.0         0.0         0.0         0.0         0.0         0.0
+proper             0.0         0.0         0.0         0.0         0.0         0.0         0.0         0.0         0.0
+
+Speech by speaker ethnicity (core per 10k; words in brackets):
+  S-formal      Maori 34.67 (10960)  Pakeha 1.79 (117368)  Other 0.0 (4310)  unknown 0.74 (13585)
+  S-semiformal  Maori 27.87 (64238)  Pakeha 4.81 (72719)  Other 0.0 (466)  unknown 14.62 (9579)
+  S-informal    Maori 39.87 (89290)  Pakeha 1.39 (482485)  Other 0.0 (37116)  unknown 1.87 (117590)
+
+Key tests:
+  [no_eth: total] SPEECH 12.36 vs WRITING 11.83 per10k: G2=1.15 p=0.28 ns LR=0.06 
+  [no_eth: total] S-formal 12.17 vs S-informal 9.62 per10k: G2=7.49 p=0.0062 ** LR=0.34 
+  [no_eth: total] S-semiformal 26.05 vs S-informal 9.62 per10k: G2=216.34 p=5.7e-49 *** LR=1.44 
+  [no_eth: total] S-formal 12.17 vs S-semiformal 26.05 per10k: G2=75.59 p=3.5e-18 *** LR=-1.1 
+  [no_eth: total] W-official/academic 6.46 vs W-press 6.0 per10k: G2=0.34 p=0.56 ns LR=0.11 
+  [no_eth: total] W-official/academic 6.46 vs W-general 19.44 per10k: G2=175.85 p=3.9e-40 *** LR=-1.59 
+  [no_eth: total] W-official/academic 6.46 vs W-fiction 10.12 per10k: G2=18.93 p=1.4e-05 *** LR=-0.65 
+  [no_eth: total] W-press 6.0 vs W-fiction 10.12 per10k: G2=22.59 p=2e-06 *** LR=-0.75 
+  [no_eth: total] W-general 19.44 vs W-fiction 10.12 per10k: G2=86.92 p=1.1e-20 *** LR=0.94 
+  [no_eth: total] S-formal 12.17 vs W-official/academic 6.46 per10k: G2=31.74 p=1.8e-08 *** LR=0.91 
+  [no_eth: total] S-informal 9.62 vs W-fiction 10.12 per10k: G2=0.47 p=0.49 ns LR=-0.07 
+  [core: total] SPEECH 7.19 vs WRITING 7.13 per10k: G2=0.02 p=0.88 ns LR=0.01 
+  [core: total] S-formal 4.1 vs S-informal 6.13 per10k: G2=9.39 p=0.0022 ** LR=-0.58 
+  [core: total] S-semiformal 15.51 vs S-informal 6.13 per10k: G2=114.88 p=8.4e-27 *** LR=1.34 
+  [core: total] S-formal 4.1 vs S-semiformal 15.51 per10k: G2=103.6 p=2.5e-24 *** LR=-1.92 
+  [core: total] W-official/academic 5.12 vs W-press 1.93 per10k: G2=29.73 p=5e-08 *** LR=1.41 
+  [core: total] W-official/academic 5.12 vs W-general 11.01 per10k: G2=57.41 p=3.5e-14 *** LR=-1.1 
+  [core: total] W-official/academic 5.12 vs W-fiction 7.28 per10k: G2=8.82 p=0.003 ** LR=-0.51 
+  [core: total] W-press 1.93 vs W-fiction 7.28 per10k: G2=69.24 p=8.7e-17 *** LR=-1.92 
+  [core: total] W-general 11.01 vs W-fiction 7.28 per10k: G2=22.33 p=2.3e-06 *** LR=0.6 
+  [core: total] S-formal 4.1 vs W-official/academic 5.12 per10k: G2=1.95 p=0.16 ns LR=-0.32 
+  [core: total] S-informal 6.13 vs W-fiction 7.28 per10k: G2=3.82 p=0.051 ns LR=-0.25 
+  [core_listed: total] SPEECH 6.74 vs WRITING 6.35 per10k: G2=1.15 p=0.28 ns LR=0.08 
+  [core_listed: total] S-formal 3.9 vs S-informal 5.73 per10k: G2=8.17 p=0.0043 ** LR=-0.55 
+  [core_listed: total] S-semiformal 14.56 vs S-informal 5.73 per10k: G2=108.59 p=2e-25 *** LR=1.35 
+  [core_listed: total] S-formal 3.9 vs S-semiformal 14.56 per10k: G2=96.05 p=1.1e-22 *** LR=-1.9 
+  [core_listed: total] W-official/academic 4.8 vs W-press 1.61 per10k: G2=32.93 p=9.5e-09 *** LR=1.58 
+  [core_listed: total] W-official/academic 4.8 vs W-general 9.74 per10k: G2=44.75 p=2.2e-11 *** LR=-1.02 
+  [core_listed: total] W-official/academic 4.8 vs W-fiction 6.46 per10k: G2=5.71 p=0.017 * LR=-0.43 
+  [core_listed: total] W-press 1.61 vs W-fiction 6.46 per10k: G2=65.13 p=7e-16 *** LR=-2.01 
+  [core_listed: total] W-general 9.74 vs W-fiction 6.46 per10k: G2=19.54 p=9.9e-06 *** LR=0.59 
+  [core_listed: total] S-formal 3.9 vs W-official/academic 4.8 per10k: G2=1.62 p=0.2 ns LR=-0.3 
+  [core_listed: total] S-informal 5.73 vs W-fiction 6.46 per10k: G2=1.67 p=0.2 ns LR=-0.17 
+  [core, Pakeha speakers only] S-formal 1.79 vs S-informal 1.39 per10k: G2=0.98 p=0.32 ns LR=0.37 
+  [core, Pakeha speakers only] S-semiformal 4.81 vs S-informal 1.39 per10k: G2=29.91 p=4.5e-08 *** LR=1.79 
+  [core, Pakeha speakers only] S-formal 1.79 vs S-semiformal 4.81 per10k: G2=13.42 p=0.00025 *** LR=-1.43 
+
+Top 30 lemmas (all scenario): speech / writing, registers present of 7, texts
+  maori             885 / 1007   in 7/7   texts 234
+  pakeha             98 /  220   in 7/7   texts 85
+  kiwi              101 /   75   in 6/7   texts 72
+  marae              93 /   42   in 7/7   texts 45
+  waitangi           37 /   67   in 7/7   texts 36
+  ngati              45 /   53   in 7/7   texts 29
+  aotearoa           13 /   57   in 7/7   texts 28
+  pa                 16 /   42   in 5/7   texts 27
+  ae                 47 /    0   in 2/7   texts 10
+  moa                 2 /   45   in 5/7   texts 8
+  hui                32 /   11   in 7/7   texts 24
+  mana               16 /   24   in 7/7   texts 24
+  whanau             35 /    2   in 4/7   texts 13
+  whakapapa          22 /    9   in 5/7   texts 14
+  kakapo              2 /   29   in 3/7   texts 4
+  tapu               21 /    8   in 5/7   texts 11
+  korero             27 /    2   in 5/7   texts 13
+  kia ora            23 /    5   in 5/7   texts 18
+  rimu                2 /   26   in 5/7   texts 11
+  kohanga reo        25 /    1   in 4/7   texts 7
+  mana motuhake      24 /    2   in 3/7   texts 4
+  manuka             13 /   12   in 5/7   texts 12
+  iwi                17 /    7   in 5/7   texts 15
+  kai                 7 /   17   in 4/7   texts 14
+  haka                4 /   20   in 3/7   texts 9
+  waka               21 /    2   in 4/7   texts 9
+  toa                16 /    7   in 4/7   texts 11
+  kura kaupapa       22 /    0   in 1/7   texts 2
+  whare              13 /    8   in 4/7   texts 9
+  pohutukawa          1 /   20   in 3/7   texts 4

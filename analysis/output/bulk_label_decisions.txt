@@ -1,0 +1,441 @@
+# id | label | note    (label: loan proper name codeswitch drop unsure other:noncore)
+DPC316:896|codeswitch|inside Maori sentence
+DGI167:1587|unsure|FLAGGED BY CLAUDE: "what about the akeake after that" - unclear referent (tree? name? song?)
+A03:158|proper|Aoraki Catchment Authority
+A03:489|proper|the Aoraki proposal (scheme name)
+G11:2|name|Hei Ariki Algie (personal name)
+MSN174:641|name|te ariki nui = title in the Maori Queen's name (Te Arikinui Dame Te Atairangikaahu)
+MSN207:116|proper|Pacific Ariki = name of an oil platform
+J32:1685|name|Atairangikaahu, listed as a personal name
+MSN174:645|name|Te Atairangikaahu (Maori Queen)
+DPC112:928|name|personal name
+DPC112:934|name|personal name
+DPC112:935|name|personal name
+DPC313:57|name|personal name (atawhai and them)
+DPC329:2893|unsure|FLAGGED BY CLAUDE: "what about atawhai what about aroha" - choosing names/values? check context
+MUS002:982|unsure|FLAGGED BY CLAUDE: "every day atawhai one person" - unclear (word kindness or a name?)
+K02:109|codeswitch|inside Maori lament (ka mate ka mate aue)
+K09:52|codeswitch|inside the Maori chant opening K09
+K09:63|codeswitch|inside the Maori chant opening K09
+K09:71|codeswitch|inside the Maori chant opening K09
+K09:72|codeswitch|inside the Maori chant opening K09
+DPC320:2600|proper|Awhina Wahine = name of an organisation (met with women at Awhina Wahine)
+G27:288|proper|song title (Pokarekareana and Haere Mai)
+G65:1041|proper|"He Taua and the Haka party" = name of the 1979 incident/group, capitalised (names first)
+G65:1067|proper|"He Taua and the Haka party incident" (capitalised incident name)
+G65:1090|proper|"He Taua and the Haka party" (capitalised incident name)
+G65:1156|proper|"He Taua and the Haka party" (capitalised incident name)
+G65:1198|proper|"He Taua and the Haka party incident" (capitalised incident name)
+K37:1123|unsure|FLAGGED BY CLAUDE: "Ugly hakari bus" - hakari = feast? or slang/name of the bus? check
+K37:1126|unsure|FLAGGED BY CLAUDE: "Ugly hakari bus" - same as K37:1123
+DPC240:1371|proper|Hamoa = Samoa (place)
+DPC240:1385|proper|Hamoa = Samoa (place)
+DPC198:1670|other:noncore|mention of the phrase (put hei konei ra on, which is a farewell)
+K10:302|drop|English 'hoes' (iron pots, hoes)
+K54:1817|drop|English 'hoe' (garden tool)
+K54:1907|drop|English 'hoe' (garden tool)
+K54:673|drop|English 'hoe' (garden tool)
+DPC240:56|drop|English 'hooha' (hoo-ha)
+L02:1741|proper|heading THE HOKIANGA (place)
+G18:735|name|Hongi Hika (person)
+K10:1001|name|Hongi (Hongi Hika)
+K10:1026|name|Hongi (Hongi Hika)
+K10:949|name|Hongi (Hongi Hika)
+K10:965|name|Hongi (Hongi Hika)
+B14:1669|proper|Hui Taumata = the Maori economic summit (event name)
+DPC334:2643|codeswitch|hui a iwi (Maori phrase)
+DGI055:829|name|Bishop Manu Huia (person)
+L24:1903|proper|story title Sign Of The Huia
+DGB014:509|other:noncore|mention: irirangi is radio (word explained)
+G65:2019|other:noncore|quotation of the slogan He iwi tahi tatou
+G65:949|other:noncore|quotation of the slogan He iwi tahi tatou
+MSN062:492|proper|Iwi Transition Agency (government agency)
+MSN062:581|proper|Ka Awatea (report / proposals name)
+J32:1194|drop|syllable fragment in a pronunciation example (POO kai WHE nua), not the word kai
+K09:1192|proper|Kai Tahu (iwi name)
+K53:1881|proper|Te Kainga = name of a house (brass letters)
+K17:369|proper|Kakapo Bay (place)
+K17:807|proper|Kakapo Bay (place)
+MUS006:1530|other:noncore|spelling/quiz mention (kakapo k a k a p o)
+MUS006:1531|other:noncore|spelling/quiz mention (kakapo k a k a p o)
+DPP010:309|proper|a place called Kakariki
+DPC013:1077|name|personal name (who is it, karaka, I think it's hepa)
+G45:1950|proper|exhibition title KARANGA KARANGA
+G45:1951|proper|exhibition title KARANGA KARANGA
+F15:421|codeswitch|nga kaumatua (Maori article + noun, glossed: the elders)
+@K76:huia|name|Huia, a character (personal name)
+@MSN062:aotearoa|proper|Te Ropu Wahine o Aotearoa (organisation name)
+@MSN174:aotearoa|proper|name (organisation / bishopric of Aotearoa)
+J32:949|drop|syllable fragment (RAU kawa) in a pronunciation example, not the word kawa
+DPC004:816|proper|Kawakawa (town)
+DPC004:817|proper|Kawakawa (town)
+DPC004:828|proper|Kawakawa (town)
+DPC112:1483|name|personal name (jack kea)
+DPC333:907|codeswitch|inside Maori stretch (kei te pai kia ora wai mo te kai)
+DGI055:2275|codeswitch|kia ora tatou (greeting + Maori pronoun)
+K73:1343|codeswitch|kia ora korua (greeting + Maori pronoun)
+B14:2002|other:noncore|mention: sayings like kia ora
+DPP006:792|other:noncore|mention: talking about what kia ora means
+DPP006:800|other:noncore|mention: talking about what kia ora means
+DPP006:815|other:noncore|mention: talking about what kia ora means
+DGI158:137|proper|Kia Tupato = name given to a campaign
+A23:132|proper|Golden Kiwi lottery
+B03:1415|proper|Golden Kiwi lottery
+B21:1894|proper|Golden Kiwi lottery
+B26:1335|proper|Golden Kiwi lottery
+K81:607|proper|Golden Kiwi lottery
+DGZ072:1039|proper|Golden Kiwi lottery
+DGZ072:1042|proper|Instant Kiwi lottery tickets
+DGZ072:1090|proper|Instant Kiwi lottery tickets
+DGZ072:1194|proper|Instant Kiwi lottery tickets
+DGZ072:1254|proper|Instant Kiwi lottery tickets
+DGZ072:1515|proper|Golden Kiwi lottery
+DGZ072:619|proper|Instant Kiwi lottery tickets
+A38:1023|proper|Flying Kiwi Fringe Festival
+A38:1145|proper|Flying Kiwi programme (festival name)
+A38:1188|proper|The Flying Kiwi (festival name)
+DGI113:5|proper|Kiwi Mathematics (name of a teaching method)
+DGI113:52|proper|Kiwi Mathematics (name of a teaching method)
+DGI113:2871|proper|Kiwi Mathematics (name of a teaching method)
+DPC098:730|proper|Kiwi Card (welfare card)
+MSN202:45|proper|Kiwi Card (welfare card)
+MSN202:531|proper|Kiwi Card (welfare card)
+MSN202:605|proper|Kiwi Card (welfare card)
+E31:582|proper|Kiwi Badges (Cubs/Scouts award name)
+E31:745|proper|Kiwi Activities (Cubs/Scouts programme name)
+K97:613|name|Kiwi Jane (nickname of a person)
+K97:786|name|brave little Kiwi (nickname of the same person)
+MSN174:62|proper|Te Kohanga Reo National Trust
+MSN174:98|proper|Te Kohanga Reo National Trust
+MSN062:631|proper|Te Puna Wai Korero (programme title)
+DPC326:1059|unsure|FLAGGED BY CLAUDE: "speak in the korimako" - korimako (bellbird) as a name of a group/class/competition? check
+DPC294:747|other:noncore|mention: learning how to say koro
+K09:76|codeswitch|inside the Maori chant opening K09
+DPC204:154|name|personal name (sam koromiko)
+G10:1765|proper|Koromiko Road
+DPC329:2811|proper|Ngati Kotahitanga = name chosen for a class group
+DPC329:2988|proper|Ngati Kotahitanga = name chosen for a class group
+DPC329:3028|proper|Ngati Kotahitanga = name chosen for a class group
+DPC329:3251|proper|Ngati Kotahitanga = name chosen for a class group
+DGI163:455|proper|Kumara (town on the West Coast)
+G42:1960|name|Kura, a character
+DGU007:805|proper|book title Nga Mahi a nga Tupuna
+MUS009:59|name|personal name (a pupil, mahi)
+MUS009:783|name|personal name (dotty mahi)
+MUS009:810|name|personal name (luther and mahi)
+G28:1202|proper|Mamaku Point
+G28:1360|proper|Mamaku Point
+G41:1855|proper|Mamaku plateau
+G11:807|proper|Te Mana o Turanga (meeting house name)
+J78:1810|proper|Mana Systems (company)
+K17:717|proper|Mana (Mana Island)
+DGI135:2664|loan|kiwi (bird) on road signs|kiwi (bird)
+@K09:koro|name|Koro Apirana: kinship term used as part of a character's name (names first); review if you prefer 1
+DGI154:6|name|personal name (barney manaia)
+@DPP010:manaia|proper|Manaia (town, Taranaki/Coromandel)
+DPC240:1157|proper|Manaaki Tauira (scholarship/scheme name)
+DPC063:2486|other:noncore|mention: talking about what the plant is called (we always called it manuka)
+DPC063:2493|other:noncore|mention: talking about what the plant is called
+DPC063:2520|other:noncore|mention: talking about what the plant is called
+DPC063:2525|other:noncore|mention: talking about what the plant is called
+DPC063:2659|other:noncore|mention: talking about what the plant is called
+DPC330:12|name|personal name (manuka jackson)
+DPC334:2039|name|personal name (manuka suggested ...)
+DPF019:197|proper|Manuka Street (hospital)
+DPF019:257|proper|Manuka Street (hospital)
+DPC331:70|codeswitch|haere ki te marae (Maori phrase)
+MSN062:508|proper|Te Herenga Waka Marae (named marae)
+DGI098:2082|proper|Matai River
+DPP006:1796|proper|the Matai (name of a boat)
+DPP006:1801|proper|the Matai boat (name of a boat)
+F26:1800|codeswitch|matauranga maori (Maori noun + modifier, like wairua Maori)
+F26:1806|codeswitch|matauranga maori (Maori noun + modifier)
+F26:1979|codeswitch|matauranga maori (Maori noun + modifier)
+MSN174:22|proper|Mana Matauranga Motuhake o Aotearoa (organisation name)
+K64:132|loan|Fresh as a Moa's Egg: jokey saying, the bird
+G28:1575|proper|Ngati Moki = name of a fisheries vessel
+DPP006:2375|other:noncore|mention: discussing motoka as a transliteration
+DPP006:2381|other:noncore|mention: discussing motoka as a transliteration
+DPC133:161|proper|the Motu (river)
+DPC133:174|proper|the Motu (river)
+DPC133:178|proper|the Motu (river)
+DPC133:206|proper|the Motu (river)
+DPC162:528|unsure|FLAGGED BY CLAUDE: "at the motus the nonhappening party" - unclear (a place/house called the motus?)
+MUC024:120|name|personal name (renee motu, netballer)
+DGI056:97|codeswitch|nau mai haere mai followed by tena koe (Maori greeting stretch)
+G25:753|name|Ngaio Marsh
+G25:858|name|Ngaio Marsh
+@*:ngaire|name|Ngaire, personal name
+DPC316:570|codeswitch|inside Maori stretch (a tiki ta ngata na oh ngata ne)
+DPC316:664|proper|Ngata College (school)
+MUL006:657|proper|the Stout-Ngata Commission
+MUL006:1701|proper|the Stout-Ngata Commission
+@*:ngata|name|Ngata, personal surname (Apirana / Whai / Tipene Ngata)
+@MUC005:nikau|name|Tawera Nikau, rugby league player
+K09:66|codeswitch|inside the Maori chant opening K09
+DPC329:3196|proper|Pai Marire (name of the religious movement)
+DGI109:2068|other:noncore|mention: "called it paki waitara" (naming the genre)
+MUC029:6649|name|Veli Patu, rugby player
+MUC029:6739|name|Veli Patu, rugby player
+MUC029:6777|name|Veli Patu, rugby player
+MUC029:6830|name|Veli Patu, rugby player
+DGI109:1875|proper|Te Pipiwharauroa (Maori newspaper title)
+J32:1649|other:noncore|mention: list of Maori words in a language article
+MSN174:748|proper|Te Reo o te Pipiwharauroa (programme title)
+MSN174:781|proper|Te Reo o te Pipiwharauroa (programme title)
+J06:640|name|Te Punga (author citation)
+K52:1196|proper|the Pounamu Decoder (named object in a gamebook)
+K52:1479|proper|the Pounamu Decoder (named object in a gamebook)
+K52:396|proper|the Pounamu Decoder (named object in a gamebook)
+K52:601|proper|the Pounamu Decoder (named object in a gamebook)
+K52:82|proper|the Pounamu Decoder (named object in a gamebook)
+K52:845|proper|the Pounamu Decoder (named object in a gamebook)
+J32:952|other:noncore|mention: pronunciation example (rangatira as RA ngatira)
+G60:1810|name|Matiu Rata (person)
+MSN062:647|proper|Te Ropu Wahine o Aotearoa (organisation name)
+D02:725|proper|Te Runanga Whakawhanaunga i nga Hahi o Aotearoa (organisation)
+D17:276|proper|Te Runanga Whakawhanaunga i nga Hahi o Aotearoa (organisation)
+K80:1766|name|Ruru, a character
+K80:1906|name|Ruru, a character
+K09:817|other:noncore|gloss: "people (tangata)" - Maori word given after its English translation
+K73:1114|unsure|FLAGGED BY CLAUDE: "Who's the baby doll tangata ringi" - unclear Maori phrase/nickname
+K27:3|proper|story title "No Tears or Tangi"
+K09:35|codeswitch|inside the Maori chant opening K09
+K77:804|proper|Taniwha soap (brand name)
+MUC005:532|name|player surname in rugby league commentary (personal name)
+MUC005:538|name|player surname (personal name)
+MUC005:546|name|player surname (personal name)
+MUC005:571|name|player surname (personal name)
+MUC029:225|name|player name in rugby commentary (tapu meleisea)
+G65:1038|proper|"He Taua and the Haka party" = name of the 1979 incident/group
+G65:1064|proper|"He Taua and the Haka party incident"
+G65:1087|proper|"He Taua and the Haka party"
+G65:1153|proper|"He Taua and the Haka party"
+G65:1195|proper|"He Taua and the Haka party incident"
+G65:1243|proper|He Taua (group name, glossed war party)
+G65:1284|proper|the He Taua group
+G65:1492|proper|the He Taua group
+K53:1800|loan|Taua = grandmother (southern kin term, like Nana)
+K53:1896|loan|Taua = grandmother (southern kin term, like Nana)
+DPC153:98|proper|Radio Tautoko (station name)
+DPC316:2311|proper|Tautoko (magazine/book series title)
+DPC316:2377|proper|Tautoko (magazine/book series title)
+DPC316:2404|proper|Tautoko (magazine/book series title)
+DPC316:2469|proper|Te Tautoko (magazine/book series title)
+DPC316:2491|proper|Tautoko (magazine/book series title)
+@*:tawa|proper|Tawa (Wellington suburb)
+K94:40|loan|tawa branch (the tree)
+K94:611|loan|tawa branch (the tree)
+DGI055:1293|proper|Nga Kaiwhakapumau i te Reo (organisation name)
+DGI154:705|unsure|FLAGGED BY CLAUDE: "our own structure te reo ariari and nzei" - looks like a name of a body/union section; check
+MSN174:744|proper|Te Reo o te Pipiwharauroa (programme title)
+MSN174:777|proper|Te Reo o te Pipiwharauroa (programme title)
+K10:751|codeswitch|E hoa pakeha tena koe (Maori greeting stretch)
+DGU007:808|proper|book title Nga Mahi a nga Tupuna
+F15:594|codeswitch|nga taonga a nga tipuna (Maori phrase, glossed)
+DPC213:1056|proper|Totara Lodge (motel name)
+DPC334:2628|unsure|FLAGGED BY CLAUDE: "she's one of us pori totara hine" - unclear (name? Maori phrase?)
+G12:1143|proper|Totara North (place)
+G12:1877|proper|Totara North (place)
+DPC115:1052|proper|Tuhonohono Tangata (department/unit name)
+DPC294:1615|proper|Turangawaewae (the marae at Ngaruawahia)
+K39:1846|drop|English 'tutu' (ballet skirt)
+K32:1917|proper|story title "The Urupa"
+G42:1032|proper|UTU (film title)
+G42:1333|proper|UTU (film title)
+G42:1615|proper|UTU (film title)
+G42:1709|proper|UTU (film title)
+G42:600|proper|UTU (film title)
+G42:919|proper|UTU (film title)
+DGB010:1763|proper|Rua Wahine (name of the group/show)
+DGB010:29|proper|Rua Wahine (name of the group/show)
+DGB010:462|proper|Rua Wahine (name of the group/show)
+DGB010:587|proper|Rua Wahine (name of the group/show)
+MSN062:648|proper|Te Ropu Wahine o Aotearoa (organisation name)
+J24:1244|drop|WAIS (Wechsler Adult Intelligence Scale)
+J24:1294|drop|WAIS (Wechsler Adult Intelligence Scale)
+J24:1825|drop|WAIS (Wechsler Adult Intelligence Scale)
+J24:1884|drop|WAIS (Wechsler Adult Intelligence Scale)
+J24:1943|drop|WAIS (Wechsler Adult Intelligence Scale)
+J24:1982|drop|WAIS (Wechsler Adult Intelligence Scale)
+J32:1756|other:noncore|mention: word etymology (the words wai water and puke)
+J32:1773|other:noncore|mention: pronunciation discussion of waipuke
+J32:1783|other:noncore|mention: pronunciation discussion of waipuke
+J32:1813|other:noncore|mention: pronunciation discussion of waipuke
+K65:879|drop|English 'wai-ing' (Thai greeting gesture)
+MSN062:630|proper|Te Puna Wai Korero (programme title)
+K14:128|proper|Waiata (fictional town name)
+K14:9|proper|Waiata (fictional town name)
+G28:1550|proper|the ferry Wairua (vessel name)
+DGI109:1815|codeswitch|waka pakepakeha (Maori phrase)
+DPP006:2122|unsure|FLAGGED BY CLAUDE: "first spoken at home waka maori" - probably 'whaka maori'/transcription issue; check
+G11:174|name|Waaka Puakanga (person)
+G11:218|name|Waaka (person)
+G17:1302|name|Waka (person)
+MSN182:1162|name|Neil Waka (newsreader)
+MSN202:1028|name|Neil Waka (newsreader)
+MSN207:968|name|Neil Waka (newsreader)
+DPC345:948|unsure|FLAGGED BY CLAUDE: "put weitama whaikai but it was already transcribed" - unclear (name? Maori phrase?)
+K59:1409|name|Hone Te Weka (person)
+C02:1246|name|Whai Ngata (person)
+DPC316:2876|other:noncore|mention: giving examples of Maori phrases (instead of 'translate into maori')
+DPC316:2873|other:noncore|mention: giving examples of Maori phrases
+DPC331:2575|other:noncore|mention: quoting a Maori phrase (there's a change from he aha whakamaoritia...)
+@DGZ024:whakapapa|proper|Whakapapa (ski field / village)
+DPC123:1640|proper|Whakapapa (ski field)
+DPC221:235|proper|Whakapapa (ski field)
+DPC221:270|proper|Whakapapa (ski field)
+DPC221:326|proper|Whakapapa (ski field)
+DPF009:1537|proper|Whakapapa (ski field)
+H07:928|proper|Matua Whangai programme (programme name)
+H07:949|proper|Matua Whangai programme (programme name)
+DGI157:1103|proper|Te Whare Rokiroki (Maori women's refuge, organisation)
+DGI157:17|proper|Te Whare Rokiroki (Maori women's refuge, organisation)
+DGI157:92|proper|Te Whare Rokiroki (Maori women's refuge, organisation)
+DPC316:2314|proper|Wharekura (magazine/book series title)
+DPC316:2433|proper|Wharekura (magazine/book series title)
+DPC316:2544|proper|Wharekura (magazine/book series title)
+MSN156:849|proper|Wharekura series (publication series title)
+J32:1166|proper|Taumata... (the long place name, quoted)
+K09:88|proper|Te Pito o te Whenua (Easter Island)
+MSN088:762|proper|Muri Whenua Incorporation
+MSN088:794|proper|Muri Whenua (organisation)
+L04:67|name|Thomas Whitireia (person)
+# ---- maori / pakeha ----
+DGB014:485|proper|Maori Language Week (event name)
+DGI055:1233|proper|the (NZ) Maori Council (organisation)
+DGI055:1300|proper|the New Zealand Maori Council (organisation)
+DGI055:1460|proper|the Maori Council (organisation)
+MUL001:745|proper|the New Zealand Maori Council (organisation)
+MUL001:776|proper|the Maori Council (organisation)
+MUL001:888|proper|the Maori Council (organisation)
+MUL001:969|proper|the Maori Council (organisation)
+MUL001:993|proper|the Maori Council (organisation)
+MUL001:1034|proper|the Maori Council (organisation)
+MUL001:1107|proper|the New Zealand Maori Council (organisation)
+MUL001:1281|proper|the Maori Council (organisation)
+B02:1885|proper|the Maori Council (organisation)
+B09:320|proper|Auckland District Maori Council (organisation)
+F12:1111|proper|Wellington District Maori Council (organisation)
+F22:478|proper|Auckland District Maori Council (organisation)
+DGI157:19|proper|Te Whare Rokiroki Maori Women's Refuge (organisation)
+DGI172:156|proper|the Maori Health Committee (council committee)
+DGI172:557|proper|the Maori Health Committee (council committee)
+DGI172:2062|proper|the Maori Health Committee (council committee)
+DGI173:758|proper|New Zealand Maoris (rugby team)
+DGI173:818|proper|the Maori All Blacks (rugby team)
+A15:384|proper|New Zealand Maoris (rugby team)
+A19:576|proper|New Zealand Maoris (rugby team)
+G01:1775|proper|New Zealand Maoris XV (rugby team)
+DGU007:490|proper|Aotea Maori Cultural Festival (event name)
+DPC112:1374|proper|(Department of) Maori Affairs
+DPC326:2709|proper|(Department of) Maori Affairs
+DPP004:2145|proper|(Department of) Maori Affairs
+MSN031:342|proper|Maori Affairs (minister's portfolio)
+MSN031:569|proper|Maori Affairs (minister's portfolio)
+MSN031:599|proper|Maori Affairs (portfolio)
+MSN062:564|proper|Minister of Maori Affairs
+MSN088:485|proper|Maori Affairs (minister's portfolio)
+MSN134:118|proper|Maori Affairs (minister's portfolio)
+MSN182:59|proper|Maori Affairs (minister's portfolio)
+MUL002:1834|proper|Minister of Maori Affairs
+A06:2027|proper|Minister of Maori Affairs
+A09:1634|proper|Board of Maori Affairs
+A09:1679|proper|director of Maori Affairs
+A09:1778|proper|Department of Maori Affairs
+A11:8|proper|Maori Affairs Minister
+A26:1277|proper|departments of Maori Affairs and Social Welfare
+B14:1328|proper|spokesman on Maori Affairs (portfolio)
+B14:1404|proper|Minister of Maori Affairs
+F17:179|proper|minister for Maori Affairs
+F17:458|proper|spokesman on Maori Affairs (portfolio)
+G11:942|proper|Maori Affairs Department
+G65:125|proper|Department of Maori Affairs
+H02:334|proper|Maori Affairs (department, in a list of departments)
+H09:266|proper|Maori Affairs (department, in a list of departments)
+H09:453|proper|Departments of Maori Affairs and Social Welfare
+H09:577|proper|Maori Affairs Christchurch Office
+DPF072:1101|proper|Ministry of Maori Development
+DPF072:1145|proper|Ministry of Maori Development
+MSN031:398|proper|Ministry for Maori Development
+DPH005:1576|proper|the Maori Battalion
+DPH005:1610|proper|the Maori Battalion
+DPP006:394|proper|the Maori Battalion
+DPP006:908|proper|the Maori Battalion
+D02:59|proper|the Maori Battalion
+MSN031:326|proper|the Maori Trustee (statutory office)
+MSN134:112|proper|a Maori Trustee loan (statutory office)
+MSN031:591|proper|the Maori Trust Office
+MSN031:654|proper|the Maori Trust Office
+MSN062:654|proper|New Zealand Maori Women's Welfare League
+J14:635|proper|Maori Women's Welfare League
+MSN174:148|proper|Maori Education Foundation
+MUL006:13|proper|Maori Councils Act
+MUL006:36|proper|Maori Councils Act
+MUL006:21|proper|Maori Land Administration Act
+MUL006:216|proper|Maori Land Administration Act
+MUL006:1320|proper|Maori Affairs Act
+MUL006:1529|proper|Maori Affairs Amendment Act
+MUL006:722|proper|Eastern Maori (electorate)
+MUL006:726|proper|Eastern Maori (electorate)
+DGI148:574|proper|Northern Maori (electorate)
+DGU007:232|proper|member for Northern Maori (electorate)
+DGU007:849|proper|member for Southern Maori (electorate)
+DGU007:1034|proper|member for Northern Maori (electorate)
+MSN088:512|proper|Northern Maori MP (electorate)
+MSN088:849|proper|Northern Maori MP (electorate)
+A08:241|proper|Northern Maori MP (electorate)
+B14:1575|proper|Eastern Maori MP (electorate)
+G06:668|proper|Eastern Maori seat (electorate)
+G06:1647|proper|Eastern Maori seat (electorate)
+A15:201|proper|Maori Advisory Board
+A25:1106|proper|Te Maori (exhibition)
+A37:626|proper|Te Maori (exhibition)
+A37:664|proper|Te Maori (exhibition)
+A40:356|proper|Te Maori exhibition
+H30:1828|proper|Te Maori (exhibition)
+H30:1888|proper|Te Maori (exhibition)
+H30:1925|proper|Te Maori (exhibition)
+H30:1963|proper|Te Maori (exhibition)
+H30:2018|proper|Te Maori (exhibition)
+A37:1505|proper|the Maori Gallery (museum gallery name, capitalised)
+B14:1514|proper|the Pakeha Coalition (group name)
+B14:1676|proper|Maori Economic Development Commission
+C02:373|proper|Maori Production Department (TVNZ)
+C11:13|proper|book title Lindauer: His Life and Maori Art
+D02:738|proper|NCC Maori Section (church council section)
+D06:241|proper|Young Maori Party
+F17:95|proper|Maori Organisation of Human Rights
+G40:1303|proper|the Maori Wars (name of the wars)
+G63:1875|proper|Maori Representation Act
+G65:155|proper|Maori International (company)
+G65:1014|proper|the Maori Land March
+K01:766|proper|the Maori Land March
+G65:1540|proper|the Maori Club (university club)
+G06:1087|proper|Maori Land Development Scheme
+H11:1631|proper|National Council of Maori Nurses
+J06:1694|proper|Maori Gully (place)
+J32:1645|proper|title: Williams's Dictionary of the Maori Language
+J61:139|proper|the Maori Land Court
+J61:879|proper|title: Te Ao Marama: Seven Maori Artists
+DGI109:812|codeswitch|te ao pakeha (Maori phrase)
+DGI109:815|codeswitch|te ao maori (Maori phrase)
+DGI109:1573|codeswitch|te ao maori (Maori phrase)
+DGI055:1372|codeswitch|tikanga maori (Maori noun + modifier)
+DPC320:2701|codeswitch|tikanga maori (Maori noun + modifier)
+DPC320:2715|codeswitch|tikanga maori (Maori noun + modifier)
+DPC320:3104|codeswitch|tikanga maori (Maori noun + modifier)
+F26:1801|codeswitch|matauranga maori (Maori noun + modifier)
+F26:1807|codeswitch|matauranga maori (Maori noun + modifier)
+F26:1980|codeswitch|matauranga maori (Maori noun + modifier)
+DPC316:1410|codeswitch|inside Maori sentence (kei te mohio ka korero maori ne)
+DPC316:2953|codeswitch|korero maori (Maori verb phrase)
+G37:187|other:noncore|mention: talking about the label Pakeha
+G37:357|other:noncore|mention: talking about the label Pakeha
+G37:968|other:noncore|mention: talking about the label Pakeha
+G37:1457|other:noncore|mention: talking about the label Maori
+G37:1662|other:noncore|mention: talking about the label Pakeha
+DGI109:2041|other:noncore|mention: the origins of the term pakeha
+DPC322:1429|loan|"the tikanga of the maori" - English clause before the Maori stretch starts
+G37:146|proper|book title Being Pakeha (Michael King)
+A23:121|proper|Golden Kiwi lottery winner (headline)

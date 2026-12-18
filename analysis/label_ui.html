@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loanword Labeller</title>
+<style>
+:root {
+  --bg: #f6f5f2; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a65; --faint: #a3a29c;
+  --line: #e3e1da; --hover: #f0eee8; --accent: #2a62c9; --mark: #fff0b3; --mark-ink: #1d1d1b;
+  --loan: #2f8a4c; --proper: #2a62c9; --name: #7b4fc2; --codeswitch: #c46a12; --drop: #c23a3a; --unsure: #808080; --other: #23828a;
+  --shadow: 0 1px 2px rgba(0,0,0,.06), 0 4px 16px rgba(0,0,0,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161614; --panel: #201f1d; --ink: #ecebe6; --muted: #a3a29c; --faint: #6b6a65;
+    --line: #34332f; --hover: #2a2926; --accent: #6f9cf0; --mark: #5a4a10; --mark-ink: #fff6d6;
+    --loan: #5bbd78; --proper: #6f9cf0; --name: #a988e6; --codeswitch: #e3964a; --drop: #e86b6b; --unsure: #9a9a9a; --other: #4fbcc4;
+    --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161614; --panel: #201f1d; --ink: #ecebe6; --muted: #a3a29c; --faint: #6b6a65;
+  --line: #34332f; --hover: #2a2926; --accent: #6f9cf0; --mark: #5a4a10; --mark-ink: #fff6d6;
+  --loan: #5bbd78; --proper: #6f9cf0; --name: #a988e6; --codeswitch: #e3964a; --drop: #e86b6b; --unsure: #9a9a9a; --other: #4fbcc4;
+  --shadow: none;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--bg); color: var(--ink); font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+button, select, input { font: inherit; color: inherit; }
+.app { display: grid; grid-template-rows: auto 1fr; height: 100vh; }
+header { display: flex; align-items: center; gap: 16px; padding: 10px 18px; border-bottom: 1px solid var(--line); background: var(--panel); }
+header h1 { font-size: 15px; margin: 0; font-weight: 650; }
+.status { font-size: 13px; color: var(--muted); }
+.status.err { color: var(--drop); font-weight: 600; }
+.spacer { flex: 1; }
+.btn { border: 1px solid var(--line); background: var(--panel); padding: 6px 12px; border-radius: 7px; cursor: pointer; }
+.btn:hover { background: var(--hover); }
+a.btn { color: var(--ink); text-decoration: none; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.main { display: grid; grid-template-columns: 320px 1fr; min-height: 0; }
+aside { border-right: 1px solid var(--line); background: var(--panel); display: flex; flex-direction: column; min-height: 0; }
+.filters { padding: 14px; display: grid; gap: 9px; border-bottom: 1px solid var(--line); }
+.filters label { font-size: 12px; color: var(--muted); display: grid; gap: 3px; }
+.filters select, .filters input[type=search] { width: 100%; padding: 6px 8px; border: 1px solid var(--line); border-radius: 7px; background: var(--bg); }
+.check { display: flex !important; align-items: center; gap: 6px; flex-direction: row; color: var(--ink) !important; font-size: 13px !important; }
+.progress { font-size: 12px; color: var(--muted); }
+.bar { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; margin-top: 4px; }
+.bar > div { height: 100%; background: var(--loan); width: 0; transition: width .2s; }
+.list { overflow-y: auto; flex: 1; }
+.item { display: grid; grid-template-columns: 10px 1fr auto; gap: 8px; align-items: center; padding: 6px 14px; cursor: pointer; border-bottom: 1px solid var(--line); font-size: 13px; }
+.item:hover { background: var(--hover); }
+.item.cur { background: var(--hover); box-shadow: inset 3px 0 0 var(--accent); }
+.item .dot { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--faint); }
+.item .w { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.item .t { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.dot.loan { background: var(--loan); border-color: var(--loan); }
+.dot.proper { background: var(--proper); border-color: var(--proper); }
+.dot.name { background: var(--name); border-color: var(--name); }
+.dot.codeswitch { background: var(--codeswitch); border-color: var(--codeswitch); }
+.dot.drop { background: var(--drop); border-color: var(--drop); }
+.dot.unsure { background: var(--unsure); border-color: var(--unsure); }
+.dot.other { background: var(--other); border-color: var(--other); }
+.lab.on.other { background: var(--other); border-color: var(--other); }
+header select { padding: 6px 8px; border: 1px solid var(--line); border-radius: 7px; background: var(--panel); }
+.stage { overflow-y: auto; padding: 24px 28px 40px; }
+.card { max-width: 920px; margin: 0 auto; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); padding: 22px 26px; }
+.pos { font-size: 12px; color: var(--muted); margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+.lemma { font-size: 26px; font-weight: 650; margin: 0; }
+.gloss { color: var(--muted); margin-top: 2px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 6px; }
+.chip { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--hover); border: 1px solid var(--line); }
+.chip.multi { background: transparent; border-color: var(--proper, #b07d00); color: var(--proper, #b07d00); font-weight: 600; }
+.mw { text-decoration: underline wavy; text-underline-offset: 4px; }
+.chip.flag { background: transparent; border-color: var(--codeswitch); color: var(--codeswitch); }
+.auto { font-size: 13px; margin-top: 8px; }
+.auto b { font-weight: 600; }
+.ctx { margin: 18px 0; padding: 16px 18px; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); font-size: 17px; line-height: 1.8; font-family: Georgia, "Times New Roman", serif; }
+.ctx .far { color: var(--faint); }
+.ctx mark { background: var(--mark); color: var(--mark-ink); padding: 1px 4px; border-radius: 4px; font-weight: 700; }
+.ctx .spk { font: 600 11px/1 -apple-system, BlinkMacSystemFont, sans-serif; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 2px 5px; margin: 0 2px; vertical-align: 2px; background: var(--panel); }
+.ctx .spk.me { color: var(--accent); border-color: var(--accent); }
+.ctxnote { font-size: 12px; color: var(--muted); margin-top: -10px; margin-bottom: 14px; }
+.labels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.lab { text-align: left; border: 1.5px solid var(--line); background: var(--panel); border-radius: 9px; padding: 9px 11px; cursor: pointer; display: grid; grid-template-columns: auto 1fr; gap: 2px 9px; }
+.lab:hover { background: var(--hover); }
+.lab kbd { grid-row: span 2; align-self: center; font: 600 12px/1 ui-monospace, Menlo, monospace; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 4px 7px; color: var(--muted); }
+.lab .n { font-weight: 600; }
+.lab .d { font-size: 12px; color: var(--muted); }
+.lab.on { color: #fff; }
+.lab.on .d, .lab.on kbd { color: rgba(255,255,255,.85); border-color: rgba(255,255,255,.5); }
+.lab.on.loan { background: var(--loan); border-color: var(--loan); }
+.lab.on.proper { background: var(--proper); border-color: var(--proper); }
+.lab.on.name { background: var(--name); border-color: var(--name); }
+.lab.on.codeswitch { background: var(--codeswitch); border-color: var(--codeswitch); }
+.lab.on.drop { background: var(--drop); border-color: var(--drop); }
+.lab.on.unsure { background: var(--unsure); border-color: var(--unsure); }
+.note { display: flex; gap: 8px; margin-top: 12px; }
+.incl { margin-top: 12px; padding: 12px; border: 1.5px dashed var(--other); border-radius: 9px; }
+.incl-q { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.incl-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.inc { text-align: left; border: 1.5px solid var(--line); background: var(--panel); border-radius: 8px; padding: 7px 10px; cursor: pointer; display: grid; gap: 1px; }
+.inc:hover { background: var(--hover); }
+.inc .n { font-weight: 600; font-size: 13px; }
+.inc .d { font-size: 12px; color: var(--muted); }
+.inc.on { background: var(--other); border-color: var(--other); color: #fff; }
+.inc.on .d { color: rgba(255,255,255,.85); }
+.incl.sense { border-color: var(--proper); }
+.inc.sns.on { background: var(--proper); border-color: var(--proper); }
+@media (max-width: 800px) { .incl-row { grid-template-columns: 1fr 1fr; } }
+.note input { flex: 1; padding: 7px 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--bg); }
+.nav { display: flex; gap: 8px; margin-top: 16px; align-items: center; }
+.bulk { font-size: 12px; color: var(--muted); margin-left: auto; text-align: right; }
+.unitw { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px; }
+.uw { border: 1.5px solid var(--line); background: var(--panel); border-radius: 7px; padding: 4px 9px; cursor: pointer; font: inherit; color: var(--ink); }
+.uw:hover { background: var(--hover); }
+.uw.sel { background: var(--proper); border-color: var(--proper); color: #fff; }
+.uw.hit { outline: 2px solid var(--codeswitch); outline-offset: 1px; }
+.ufields { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; margin-bottom: 12px; }
+.ufields label { display: grid; gap: 4px; font-size: 13px; font-weight: 600; }
+.ufields input, .ufields select { padding: 7px 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--bg); color: var(--ink); font-weight: 400; }
+.ulabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 12px; }
+.ul { border: 1.5px solid var(--line); background: var(--panel); border-radius: 7px; padding: 5px 10px; cursor: pointer; font: inherit; color: var(--ink); }
+.ul.on { color: #fff; }
+.umsg { font-size: 13px; min-height: 18px; margin-bottom: 10px; }
+.umsg.err { color: var(--drop); }
+.empty { text-align: center; color: var(--muted); padding: 80px 20px; }
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,.4); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 10; }
+.modal.open { display: flex; }
+.modal .box { background: var(--panel); border-radius: 12px; max-width: 860px; width: 100%; max-height: 85vh; overflow: auto; padding: 20px 24px; border: 1px solid var(--line); }
+.modal pre { font: 12px/1.5 ui-monospace, Menlo, monospace; white-space: pre-wrap; background: var(--bg); padding: 12px; border-radius: 8px; }
+.keys td { padding: 3px 14px 3px 0; }
+.keys kbd { font: 600 12px ui-monospace, Menlo, monospace; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 1px 6px; }
+@media (max-width: 800px) {
+  .main { grid-template-columns: 1fr; }
+  aside { max-height: 40vh; }
+  .labels { grid-template-columns: 1fr 1fr; }
+  .stage { padding: 16px; }
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>Loanword Labeller</h1>
+    <span class="status" id="status">Loading…</span>
+    <span class="spacer"></span>
+    <button class="btn" id="helpBtn" title="Keyboard shortcuts (?)">Shortcuts</button>
+    <a class="btn" href="/api/export" download>Download CSV</a>
+    <select id="otherMode" title="How hits labelled “Other” are counted when the analysis runs">
+      <option value="noncore">Undecided “Other”: counted, not core</option>
+      <option value="drop">Undecided “Other”: dropped</option>
+      <option value="core">Undecided “Other”: counted as loanwords</option>
+    </select>
+    <button class="btn primary" id="rerunBtn">Re-run analysis</button>
+  </header>
+  <div class="main">
+    <aside>
+      <div class="filters">
+        <label>Queue<select id="queue"></select></label>
+        <label>Register<select id="register"><option value="">All registers</option></select></label>
+        <label>Search word, form or text id<input type="search" id="search" placeholder="e.g. pa, K10, Ngata"></label>
+        <label>Order<select id="order">
+          <option value="corpus">Corpus order</option>
+          <option value="word">Grouped by word</option>
+          <option value="random">Random (fixed seed, for sampling)</option>
+        </select></label>
+        <label class="check"><input type="checkbox" id="unlabelled"> Only show unlabelled</label>
+        <div class="progress"><span id="progText"></span><div class="bar"><div id="progBar"></div></div></div>
+      </div>
+      <div class="list" id="list"></div>
+    </aside>
+    <div class="stage" id="stage"></div>
+  </div>
+</div>
+
+<div class="modal" id="help"><div class="box">
+  <h3 style="margin-top:0">Keyboard shortcuts</h3>
+  <table class="keys">
+    <tr><td><kbd>1</kbd>–<kbd>7</kbd></td><td>Apply a label and move to the next unlabelled hit</td></tr>
+    <tr><td><kbd>Shift</kbd>+<kbd>1</kbd>–<kbd>7</kbd></td><td>Apply that label to every unlabelled hit of the same form in the current view</td></tr>
+    <tr><td><kbd>→</kbd> / <kbd>J</kbd></td><td>Next hit</td></tr>
+    <tr><td><kbd>←</kbd> / <kbd>K</kbd></td><td>Previous hit</td></tr>
+    <tr><td><kbd>Space</kbd></td><td>Jump to the next unlabelled hit</td></tr>
+    <tr><td><kbd>0</kbd> / <kbd>Backspace</kbd></td><td>Clear this hit's label</td></tr>
+    <tr><td><kbd>N</kbd></td><td>Write a note (Enter saves, Esc leaves)</td></tr>
+    <tr><td><kbd>U</kbd></td><td>Join this word with its neighbours into one unit (e.g. Te Huhu, Tū Tangata)</td></tr>
+    <tr><td><kbd>?</kbd></td><td>Show this help</td></tr>
+  </table>
+  <h3>What the labels do in the analysis</h3>
+  <table class="keys" id="labelHelp"></table>
+  <p style="color:var(--muted);font-size:13px">Every label saves instantly to <code id="filePath"></code>. Run “Re-run analysis” (or <code>python3 analysis/loanwords.py</code>) to update the counts.</p>
+  <button class="btn" data-close>Close</button>
+</div></div>
+
+<div class="modal" id="unit"><div class="box">
+  <h3 style="margin-top:0">Join words into one unit</h3>
+  <div style="font-size:13px;color:var(--muted)">Click words to add or remove them at either end (2–6 words, must include the outlined hit). The unit is added to the word list, so <b>every</b> occurrence in both corpora becomes one hit; labels already on its words are carried over.</div>
+  <div class="unitw" id="unitWords"></div>
+  <div class="ufields">
+    <label>Spelling (add macrons)<input id="unitMac" placeholder="e.g. Te Huhu"></label>
+    <label>Category<select id="unitCat"></select></label>
+    <label style="grid-column:1/-1">What it is / meaning<input id="unitGloss" placeholder="e.g. family name (the Te Huhu family)"></label>
+  </div>
+  <div style="font-size:13px;font-weight:600">Label for this hit</div>
+  <div class="ulabs" id="unitLabs"></div>
+  <div class="umsg" id="unitMsg"></div>
+  <button class="btn primary" id="unitGo">Join and re-run analysis</button>
+  <button class="btn" data-close>Cancel</button>
+</div></div>
+
+<div class="modal" id="rerun"><div class="box">
+  <h3 style="margin-top:0">Analysis output</h3>
+  <pre id="rerunOut">Running…</pre>
+  <button class="btn" data-close>Close</button>
+</div></div>
+
+<script>
+const LABELS = [
+  { key: '1', id: 'loan', name: 'Loanword', desc: 'Māori word used in English. Counted, in core.' },
+  { key: '2', id: 'proper', name: 'Place / group name', desc: 'Place, iwi, organisation, title. Counted, not core.' },
+  { key: '3', id: 'name', name: 'Personal name', desc: 'Someone’s name. Dropped from all counts.' },
+  { key: '4', id: 'codeswitch', name: 'Code-switch', desc: 'Part of a Māori-language stretch. Not core.' },
+  { key: '5', id: 'drop', name: 'Not Māori', desc: 'False match (English, other language). Dropped.' },
+  { key: '6', id: 'unsure', name: 'Unsure', desc: 'Keeps the automatic treatment. Revisit later.' },
+  { key: '7', id: 'other', name: 'Other', desc: 'Doesn’t fit (e.g. a mention: “the word hoe”). Write a note, then choose below whether it counts.' },
+];
+const INCLUDE = [
+  { id: 'core', name: 'Count as loanword', desc: 'Counted, in core' },
+  { id: 'noncore', name: 'Count, not core', desc: 'In “all” totals only' },
+  { id: 'drop', name: 'Exclude', desc: 'Dropped from every count' },
+  { id: '', name: 'Decide later', desc: 'Uses the menu by “Re-run analysis”' },
+];
+const LAB = Object.fromEntries(LABELS.map(l => [l.id, l]));
+const GROUPS = [
+  ['unsure', 'Labelled unsure (to resolve)'],
+  ['flagged', 'Core loanwords, flagged'],
+  ['codeswitch', 'Automatic code-switches'],
+  ['proper', 'Automatic proper nouns'],
+  ['clean', 'Core loanwords, unflagged'],
+  ['ethnonym', 'Ethnonyms (Māori, Pākehā, Kiwi)'],
+  ['uncertain', 'Uncertain transcription &lt;?&gt; (counted, not core)'],
+  ['multi', 'Possible multi-word units (sweep), by phrase'],
+  ['stretch', 'Many Māori-looking words nearby (check)'],
+  ['all', 'Everything'],
+];
+const AUTO = {
+  flagged: 'Loanword, counted in core (flagged for checking)',
+  clean: 'Loanword, counted in core',
+  proper: 'Proper noun, excluded from core',
+  codeswitch: 'Code-switch, excluded from core',
+  ethnonym: 'Ethnonym, reported separately',
+  uncertain: 'Uncertain transcription <?>: counted in the totals but never core, whatever the label (drop or name still removes it)',
+};
+const REG_NAMES = {
+  'S-formal': 'Speech · formal', 'S-semiformal': 'Speech · semi-formal', 'S-informal': 'Speech · informal',
+  'W-press': 'Writing · press', 'W-official/academic': 'Writing · official/academic',
+  'W-general': 'Writing · general prose', 'W-fiction': 'Writing · fiction',
+};
+
+let hits = [], labels = {}, view = [], cur = 0, randRank = [], categories = [];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const store = {
+  get(k, d) { try { const v = localStorage.getItem('lab:' + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem('lab:' + k, JSON.stringify(v)); } catch {} },
+};
+
+// ---------- saving ----------
+let chain = Promise.resolve(), failed = 0;
+function setStatus(text, err) { const s = $('status'); s.textContent = text; s.className = 'status' + (err ? ' err' : ''); }
+function post(ids, label, note, include, sense) {
+  const body = { ids, label };
+  if (note !== undefined) body.note = note;
+  if (include !== undefined) body.include = include;
+  if (sense !== undefined) body.sense = sense;
+  chain = chain.then(() => fetch('/api/label', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+    .then(r => r.ok ? r.json() : Promise.reject(r.status))
+    .then(d => { failed = 0; setStatus(`Saved · ${d.total} labelled`); })
+    .catch(() => { failed++; setStatus('Not saved. Is label_server.py still running? Labels will retry on your next action.', true); retryLater(ids, label, note, include, sense); }));
+}
+let retryBuf = [];
+function retryLater(ids, label, note, include, sense) { retryBuf.push([ids, label, note, include, sense]); }
+function flushRetry() { if (!retryBuf.length) return; const b = retryBuf; retryBuf = []; b.forEach(a => post(...a)); }
+
+function apply(ids, label) {
+  const now = new Date().toISOString();
+  const note = $('noteInput') ? $('noteInput').value : undefined;
+  flushRetry();
+  ids.forEach(id => {
+    if (!label) delete labels[id];
+    else labels[id] = { ...(labels[id] || {}), label, labelled_at: now, ...(ids.length === 1 && note !== undefined ? { note } : {}),
+                        include: label === 'other' ? (labels[id]?.include || '') : '' };
+  });
+  post(ids, label, ids.length === 1 ? note : undefined);
+  ids.forEach(updateListItem);
+  updateProgress();
+}
+const needsSense = (h, l) => h.senses.length && l && l.label !== 'drop' && l.label !== 'name';
+function setSense(val) {
+  const h = hits[view[cur]], l = labels[h.id];
+  if (!needsSense(h, l)) return;
+  const note = $('noteInput').value;
+  l.sense = val; l.note = note;
+  flushRetry();
+  post([h.id], l.label, note, undefined, val);
+  render();
+  if (l.label !== 'other') setTimeout(nextUnlabelled, 150);
+}
+function setInclude(val) {
+  const h = hits[view[cur]], l = labels[h.id];
+  if (!l || l.label !== 'other') return;
+  const note = $('noteInput').value;
+  l.include = val; l.note = note;
+  flushRetry();
+  post([h.id], 'other', note, val);
+  render();
+  setTimeout(nextUnlabelled, 150);
+}
+
+// ---------- filtering ----------
+function mulberry(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function inQueue(h, q) {
+  if (q === 'all') return true;
+  if (q === 'unsure') return h.group !== 'uncertain' && !!(labels[h.id] && labels[h.id].label === 'unsure');
+  if (q === 'multi') return !!h.multi;
+  if (q === 'stretch') return h.flags.includes('many Maori-looking words nearby');
+  return h.group === q;
+}
+function rebuild(keepId, fallback) {
+  const q = $('queue').value, reg = $('register').value, s = $('search').value.trim().toLowerCase();
+  const only = $('unlabelled').checked, order = $('order').value;
+  view = [];
+  hits.forEach((h, i) => {
+    if (!inQueue(h, q) || (reg && h.register !== reg)) return;
+    if (s && !(h.lemma.includes(s) || h.form.toLowerCase().includes(s) || h.text.toLowerCase() === s || h.mac.toLowerCase().includes(s))) return;
+    if (only && labels[h.id] && !(q === 'unsure')) return;
+    view.push(i);
+  });
+  if (q === 'multi') view.sort((a, b) => hits[a].multi.phrase.localeCompare(hits[b].multi.phrase) || a - b);
+  else if (order === 'word') view.sort((a, b) => hits[a].lemma.localeCompare(hits[b].lemma) || a - b);
+  if (order === 'random') view.sort((a, b) => randRank[a] - randRank[b]);
+  const k = keepId ? view.findIndex(i => hits[i].id === keepId) : -1;
+  cur = k >= 0 ? k : Math.max(0, Math.min(fallback ?? 0, view.length - 1));
+  store.set('filters', { q, reg, s, only, order });
+  renderList(); render(); updateProgress();
+}
+
+// ---------- rendering ----------
+function renderList() {
+  $('list').innerHTML = view.map((i, k) => {
+    const h = hits[i], l = labels[h.id];
+    return `<div class="item${k === cur ? ' cur' : ''}" data-k="${k}" id="it-${k}"><span class="dot ${l ? l.label : ''}"></span><span class="w">${esc(h.form)}</span><span class="t">${esc(h.text)}</span></div>`;
+  }).join('') || '<div class="empty" style="padding:30px">No hits match.</div>';
+}
+function updateListItem(id) {
+  const k = view.findIndex(i => hits[i].id === id); if (k < 0) return;
+  const el = document.querySelector(`#it-${k} .dot`); if (el) el.className = 'dot ' + (labels[id]?.label || '');
+}
+function markCurrent(prev) {
+  document.getElementById('it-' + prev)?.classList.remove('cur');
+  const el = document.getElementById('it-' + cur);
+  if (el) { el.classList.add('cur'); el.scrollIntoView({ block: 'nearest' }); }
+}
+function ctxHTML(h) {
+  const turns = new Map(h.turns.map(([o, s]) => [o, s]));
+  const out = [];
+  for (let k = 0; k < h.ctx.length; k++) {
+    if (turns.has(k)) { const s = turns.get(k) || '?'; out.push(`<span class="spk${s === h.speaker ? ' me' : ''}">${esc(s)}</span>`); }
+    const near = k >= h.at - 8 && k < h.at + h.n + 8;
+    const inMw = h.multi && h.multi.at !== undefined && k >= h.multi.at && k < h.multi.at + h.multi.n;
+    let w = `<span class="${near ? '' : 'far'}${inMw ? ' mw' : ''}">${esc(h.ctx[k])}</span>`;
+    if (k === h.at) w = '<mark>' + w;
+    if (k === h.at + h.n - 1) w = w + '</mark>';
+    out.push(w);
+  }
+  return out.join(' ');
+}
+function render() {
+  const stage = $('stage');
+  if (!view.length) { stage.innerHTML = '<div class="empty">Nothing in this view. Change the queue or filters on the left.</div>'; return; }
+  const h = hits[view[cur]], l = labels[h.id];
+  const same = view.filter(i => hits[i].form.toLowerCase() === h.form.toLowerCase() && !labels[hits[i].id] && hits[i].id !== h.id).length;
+  const flags = h.flags ? h.flags.split('; ').filter(Boolean) : [];
+  const who = h.corpus === 'WSC' ? `Speaker ${esc(h.speaker || '?')} · ${esc(h.ethnicity || 'unknown')}` : '';
+  stage.innerHTML = `<div class="card">
+    <div class="pos">${cur + 1} of ${view.length} in view · hit ${esc(h.id)}</div>
+    <h2 class="lemma">${esc(h.mac || h.lemma)}</h2>
+    <div class="gloss">${esc(h.gloss)}${h.eng ? ` · English: <i>${esc(h.eng)}</i>` : ''}</div>
+    <div class="meta">
+      <span class="chip">${esc(REG_NAMES[h.register] || h.register)}</span>
+      <span class="chip">${esc(h.text)}</span>
+      ${who ? `<span class="chip">${who}</span>` : ''}
+      <span class="chip">category: ${esc(h.category)}</span>
+      ${h.corpus === 'WSC' ? `<span class="chip">WSC Māori tag: ${h.tagged === 'Y' ? 'yes' : 'no'}</span>` : ''}
+      ${h.multi ? `<span class="chip multi" title="${esc('joined because: ' + h.multi.why)}">possible multi-word unit: “${esc(h.multi.phrase)}” (${h.multi.hits} hit${h.multi.hits > 1 ? 's' : ''} in corpus)${h.multi.decision ? ' · decision: ' + esc(h.multi.decision) : ''}</span>` : ''}
+      ${flags.map(f => `<span class="chip flag">${esc(f)}</span>`).join('')}
+    </div>
+    <div class="auto">Automatic treatment: <b>${esc(AUTO[h.group])}</b></div>
+    <div class="ctx">${ctxHTML(h)}</div>
+    <div class="ctxnote">${h.corpus === 'WSC' ? 'Transcript is lower case; CAPITALS mark emphasis. Boxes mark speaker turns (blue = this speaker).' : 'Punctuation is stripped by the tokenizer; capitalisation is original.'} Grey text is wider context.</div>
+    <div class="labels">${LABELS.map(x => `<button class="lab ${x.id}${l && l.label === x.id ? ' on' : ''}" data-label="${x.id}"><kbd>${x.key}</kbd><span class="n">${x.name}</span><span class="d">${x.desc}</span></button>`).join('')}</div>
+    ${l && l.label === 'other' ? `<div class="incl"><div class="incl-q">Does this “Other” hit count in the analysis?</div>
+      <div class="incl-row">${INCLUDE.map(x => `<button class="inc${(l.include || '') === x.id ? ' on' : ''}" data-inc="${x.id}"><span class="n">${x.name}</span><span class="d">${x.desc}</span></button>`).join('')}</div></div>` : ''}
+    ${needsSense(h, l) ? `<div class="incl sense"><div class="incl-q">Which meaning of “${esc(h.lemma)}” is this?${l.sense ? '' : ' <span style="color:var(--drop)">(not set yet)</span>'}</div>
+      <div class="incl-row">${h.senses.map(s => `<button class="inc sns${l.sense === s.id ? ' on' : ''}" data-sense="${esc(s.id)}"><span class="n">${esc(s.id)}</span><span class="d">${esc(s.gloss)} · ${esc(s.category)}</span></button>`).join('')}</div></div>` : ''}
+    <div class="note"><input id="noteInput" placeholder="Note (optional), e.g. “Koro Wetere, MP”" value="${esc(l?.note || '')}"><button class="btn" id="clearBtn" title="Clear label (0)">Clear label</button></div>
+    <div class="nav">
+      <button class="btn" id="prevBtn">← Prev</button>
+      <button class="btn" id="nextBtn">Next →</button>
+      <button class="btn" id="skipBtn">Next unlabelled (Space)</button>
+      <button class="btn" id="unitBtn" title="Join this word with its neighbours into one unit (U)">Join into one unit…</button>
+      <div class="bulk">${same ? `${same} more unlabelled “${esc(h.form)}” in this view.<br>Shift + number labels them all.` : ''}</div>
+    </div>
+  </div>`;
+  stage.querySelectorAll('.lab').forEach(b => b.onclick = () => label(b.dataset.label, false));
+  stage.querySelectorAll('.inc:not(.sns)').forEach(b => b.onclick = () => setInclude(b.dataset.inc));
+  stage.querySelectorAll('.inc.sns').forEach(b => b.onclick = () => setSense(b.dataset.sense));
+  $('prevBtn').onclick = () => go(cur - 1);
+  $('nextBtn').onclick = () => go(cur + 1);
+  $('skipBtn').onclick = nextUnlabelled;
+  $('unitBtn').onclick = openUnit;
+  $('clearBtn').onclick = () => { apply([h.id], ''); render(); };
+  const ni = $('noteInput');
+  ni.onkeydown = e => { if (e.key === 'Enter' || e.key === 'Escape') { e.preventDefault(); ni.blur(); } };
+  ni.onchange = () => { if (labels[h.id]) { labels[h.id].note = ni.value; post([h.id], labels[h.id].label, ni.value); } };
+  store.set('cur', h.id);
+}
+function updateProgress() {
+  const q = $('queue').value;
+  const inq = hits.filter(h => inQueue(h, q));
+  const done = inq.filter(h => labels[h.id]).length;
+  $('progText').textContent = `${done} of ${inq.length} labelled in this queue · ${Object.keys(labels).length} labelled overall`;
+  $('progBar').style.width = (inq.length ? done / inq.length * 100 : 0) + '%';
+  const sel = $('queue'), v = sel.value;
+  sel.innerHTML = GROUPS.map(([g, name]) => {
+    const all = hits.filter(h => inQueue(h, g)), d = all.filter(h => labels[h.id]).length;
+    return `<option value="${g}">${name} (${d}/${all.length})</option>`;
+  }).join('');
+  sel.value = v;
+}
+
+// ---------- actions ----------
+function go(k) { if (!view.length) return; const prev = cur; cur = Math.max(0, Math.min(view.length - 1, k)); markCurrent(prev); render(); }
+function nextUnlabelled() {
+  for (let s = 1; s <= view.length; s++) { const k = (cur + s) % view.length; if (!labels[hits[view[k]].id]) return go(k); }
+  setStatus('Everything in this view is labelled.');
+}
+function label(id, bulk) {
+  if (!view.length) return;
+  const h = hits[view[cur]];
+  if (bulk) {
+    const ids = view.map(i => hits[i]).filter(x => x.form.toLowerCase() === h.form.toLowerCase() && (!labels[x.id] || x.id === h.id)).map(x => x.id);
+    if (!confirm(`Label ${ids.length} hit(s) of “${h.form}” in this view as “${LAB[id].name}”?`)) return;
+    apply(ids, id);
+  } else apply([h.id], id);
+  render();
+  if (!bulk && needsSense(h, labels[h.id]) && !labels[h.id].sense) {   // stay here to pick the meaning
+    setStatus(`Now choose which meaning of “${h.lemma}” this is.`);
+    return;
+  }
+  if (id === 'other' && !bulk) {           // stay here so a note can be written
+    const ni = $('noteInput'); ni.focus(); ni.placeholder = 'What is it? e.g. “mention”. Then click whether it counts.';
+    return;
+  }
+  setTimeout(nextUnlabelled, 120);
+}
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT' || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (document.querySelector('.modal.open')) { if (e.key === 'Escape') closeModals(); return; }
+  const m = e.code.match(/^(?:Digit|Numpad)([0-7])$/);
+  if (m) {
+    e.preventDefault();
+    if (m[1] === '0') { if (view.length) { apply([hits[view[cur]].id], ''); render(); } return; }
+    return label(LABELS[+m[1] - 1].id, e.shiftKey);
+  }
+  if (e.key === 'ArrowRight' || e.key === 'j') { e.preventDefault(); go(cur + 1); }
+  else if (e.key === 'ArrowLeft' || e.key === 'k') { e.preventDefault(); go(cur - 1); }
+  else if (e.key === ' ') { e.preventDefault(); nextUnlabelled(); }
+  else if (e.key === 'Backspace') { e.preventDefault(); if (view.length) { apply([hits[view[cur]].id], ''); render(); } }
+  else if (e.key === 'n') { e.preventDefault(); $('noteInput')?.focus(); }
+  else if (e.key === '?') { openModal('help'); }
+  else if (e.key === 'u') { e.preventDefault(); openUnit(); }
+});
+$('list').addEventListener('click', e => { const it = e.target.closest('.item'); if (it) go(+it.dataset.k); });
+['queue', 'register', 'order', 'unlabelled'].forEach(id => $(id).addEventListener('change', () => rebuild()));
+let st; $('search').addEventListener('input', () => { clearTimeout(st); st = setTimeout(() => rebuild(), 200); });
+function openModal(id) { $(id).classList.add('open'); }
+function closeModals() { document.querySelectorAll('.modal').forEach(m => m.classList.remove('open')); }
+document.querySelectorAll('[data-close]').forEach(b => b.onclick = closeModals);
+document.querySelectorAll('.modal').forEach(m => m.addEventListener('click', e => { if (e.target === m) closeModals(); }));
+$('helpBtn').onclick = () => openModal('help');
+$('otherMode').value = store.get('otherMode', 'noncore');
+$('otherMode').onchange = () => store.set('otherMode', $('otherMode').value);
+$('rerunBtn').onclick = () => {
+  $('rerunOut').textContent = 'Running loanwords.py… (about 10–20 seconds)'; openModal('rerun');
+  fetch('/api/rerun', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ other: $('otherMode').value }) }).then(r => r.json())
+    .then(d => { $('rerunOut').textContent = (d.ok ? '' : 'ERROR\n') + d.output; })
+    .catch(() => { $('rerunOut').textContent = 'Could not reach label_server.py.'; });
+};
+
+
+// ---------- join into one unit ----------
+const U = { s: 0, e: 0, lo: 0, hi: 0, label: 'proper', h: null };
+function unitText() { return U.h.ctx.slice(U.s, U.e).join(' '); }
+function drawUnit() {
+  const h = U.h;
+  $('unitWords').innerHTML = h.ctx.slice(U.lo, U.hi).map((w, j) => {
+    const k = U.lo + j, sel = k >= U.s && k < U.e, hit = k >= h.at && k < h.at + h.n;
+    return `<button class="uw${sel ? ' sel' : ''}${hit ? ' hit' : ''}" data-k="${k}">${esc(w)}</button>`;
+  }).join('');
+  $('unitWords').querySelectorAll('.uw').forEach(b => b.onclick = () => {
+    const k = +b.dataset.k, before = unitText();
+    if (k < U.s) U.s = k; else if (k >= U.e) U.e = k + 1;
+    else if (k === U.s && k < h.at) U.s++; else if (k === U.e - 1 && k >= h.at + h.n) U.e--;
+    if ($('unitMac').value === before || !$('unitMac').value) $('unitMac').value = unitText();
+    drawUnit();
+  });
+  $('unitLabs').innerHTML = LABELS.filter(x => x.id !== 'unsure').map(x =>
+    `<button class="ul${U.label === x.id ? ' on' : ''}" data-l="${x.id}" style="${U.label === x.id ? `background:var(--${x.id});border-color:var(--${x.id})` : ''}">${x.key} ${x.name}</button>`).join('');
+  $('unitLabs').querySelectorAll('.ul').forEach(b => b.onclick = () => {
+    U.label = b.dataset.l;
+    if (U.label === 'proper' || U.label === 'name') $('unitCat').value = 'proper';
+    drawUnit();
+  });
+}
+function openUnit() {
+  if (!view.length) return;
+  const h = hits[view[cur]];
+  U.h = h; U.lo = Math.max(0, h.at - 6); U.hi = Math.min(h.ctx.length, h.at + h.n + 6);
+  if (h.multi && h.multi.at !== undefined) { U.s = h.multi.at; U.e = h.multi.at + h.multi.n; }
+  else if (h.at > 0 && /^(te|nga|ngati|ngai)$/i.test(h.ctx[h.at - 1])) { U.s = h.at - 1; U.e = h.at + h.n; }
+  else { U.s = h.at; U.e = Math.min(h.ctx.length, h.at + h.n + 1); }
+  const l = labels[h.id];
+  U.label = l && l.label !== 'unsure' ? l.label : 'proper';
+  $('unitCat').innerHTML = categories.map(c => `<option>${esc(c)}</option>`).join('');
+  $('unitCat').value = (U.label === 'proper' || U.label === 'name') ? 'proper' : h.category;
+  $('unitMac').value = unitText();
+  $('unitGloss').value = '';
+  $('unitMsg').textContent = ''; $('unitMsg').className = 'umsg';
+  $('unitGo').disabled = false;
+  drawUnit();
+  openModal('unit');
+  $('unitMac').focus();
+}
+$('unitGo').onclick = () => {
+  const h = U.h, msg = $('unitMsg');
+  if (U.e - U.s < 2) { msg.textContent = 'Select at least two words.'; msg.className = 'umsg err'; return; }
+  const body = { id: h.id, start: U.s, end: U.e, mac: $('unitMac').value.trim(), gloss: $('unitGloss').value.trim(),
+                 category: $('unitCat').value, label: U.label, note: $('noteInput')?.value || '', other: $('otherMode').value };
+  $('unitGo').disabled = true; msg.className = 'umsg';
+  msg.textContent = 'Adding to the word list and re-running the analysis… (about 30 seconds)';
+  const k0 = cur;
+  chain = chain.then(() => fetch('/api/join', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+    .then(r => r.json().then(d => ({ ok: r.ok, d })))
+    .then(({ ok, d }) => {
+      if (!ok) { msg.textContent = d.error || 'Failed.'; msg.className = 'umsg err'; $('unitGo').disabled = false; return; }
+      return Promise.all([fetch('/api/data').then(r => r.json()), fetch('/api/labels').then(r => r.json())]).then(([dd, ll]) => {
+        hits = dd.hits; labels = ll; categories = dd.categories || categories;
+        const rnd = mulberry(20261211); randRank = hits.map(() => rnd());
+        closeModals();
+        rebuild(d.new_id, k0);
+        setStatus(`Joined “${d.lemma}”: ${d.occurrences} occurrence(s) in the corpora, ${d.carried} other label(s) carried over · ${d.total} labelled`);
+      });
+    })
+    .catch(() => { msg.textContent = 'Could not reach label_server.py.'; msg.className = 'umsg err'; $('unitGo').disabled = false; }));
+};
+
+// ---------- start ----------
+Promise.all([fetch('/api/data').then(r => r.json()), fetch('/api/labels').then(r => r.json())]).then(([d, l]) => {
+  hits = d.hits; labels = l; categories = d.categories || [];
+  $('filePath').textContent = d.file;
+  $('labelHelp').innerHTML = LABELS.map(x => `<tr><td><kbd>${x.key}</kbd> ${x.name}</td><td>${x.desc}</td></tr>`).join('');
+  const rnd = mulberry(20261211); randRank = hits.map(() => rnd());
+  const regs = [...new Set(hits.map(h => h.register))];
+  $('register').innerHTML += regs.map(r => `<option value="${esc(r)}">${esc(REG_NAMES[r] || r)}</option>`).join('');
+  updateProgress();
+  const f = store.get('filters', { q: 'flagged', reg: '', s: '', only: false, order: 'corpus' });
+  $('queue').value = f.q; $('register').value = f.reg; $('search').value = f.s; $('unlabelled').checked = f.only; $('order').value = f.order;
+  rebuild(store.get('cur', null));
+  setStatus(`Ready · ${Object.keys(labels).length} labelled`);
+}).catch(() => setStatus('Could not load data. Start it with: python3 analysis/label_server.py', true));
+</script>
+</body>
+</html>

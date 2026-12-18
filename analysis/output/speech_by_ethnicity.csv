@@ -1,0 +1,17 @@
+register,ethnicity,words,all n,all per10k,core n,core per10k
+S-formal,Maori,10960,247,225.36,38,34.67
+S-formal,Pakeha,117368,208,17.72,21,1.79
+S-formal,Other,4310,0,0.0,0,0.0
+S-formal,unknown,13585,12,8.83,1,0.74
+S-semiformal,Maori,64238,694,108.04,179,27.87
+S-semiformal,Pakeha,72719,97,13.34,35,4.81
+S-semiformal,Other,466,1,21.46,0,0.0
+S-semiformal,unknown,9579,28,29.23,14,14.62
+S-informal,Maori,89290,770,86.24,356,39.87
+S-informal,Pakeha,482485,211,4.37,67,1.39
+S-informal,Other,37116,1,0.27,0,0.0
+S-informal,unknown,117590,84,7.14,22,1.87
+SPEECH,Maori,164488,1711,104.02,573,34.84
+SPEECH,Pakeha,672572,516,7.67,123,1.83
+SPEECH,Other,41892,2,0.48,0,0.0
+SPEECH,unknown,140754,124,8.81,37,2.63

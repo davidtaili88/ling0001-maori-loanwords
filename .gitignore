@@ -1,0 +1,14 @@
+# Licensed corpora and their guides: not redistributable
+WSC 1/
+WWC 3/
+*.zip
+WSCGuide 1.doc
+WWC Guide.doc
+
+# Project plan (already submitted separately)
+Ling 0001 Project Plan.docx
+
+# Local clutter
+__pycache__/
+.DS_Store
+*.before_*

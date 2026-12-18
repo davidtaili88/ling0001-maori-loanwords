@@ -1,0 +1,11 @@
+1. G2 recomputed with scipy
+OK  core: speech vs writing                    counts 733/1,019,706 vs 721/1,010,740  script G2=0.02  scipy G2=0.02 p=0.884  report says 0.02
+OK  core: Maori vs Pakeha speakers             counts 573/164,488 vs 123/672,572  script G2=1269.22  scipy G2=1269.22 p=5.54e-278  report says 1269.22
+OK  whanau: informal speech vs official/academic counts 21/726,481 vs 2/216,740  script G2=3.26  scipy G2=3.26 p=0.0711  report says 3.26
+OK  core: informal vs formal speech            counts 445/726,481 vs 60/146,223  script G2=9.39  scipy G2=9.39 p=0.00218  report says 9.39
+
+2. Raw counts straight from the corpus files (all occurrences, before any labelling)
+   kohanga reo    raw speech   25  raw writing    2   |  core count speech   23  writing    1
+   kura kaupapa   raw speech   22  raw writing    0   |  core count speech   22  writing    0
+   marae          raw speech   95  raw writing   78   |  core count speech   81  writing   39
+   (raw can be higher than core: raw includes names, e.g. a marae's name, and <?> uncertain words)
